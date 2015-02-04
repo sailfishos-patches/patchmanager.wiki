@@ -1,5 +1,6 @@
 [Sailfishos patches (base)](https://openrepos.net/content/sfietkonstantin/sailfishos-patches-base) bundle
-* Better Call-Log. Patches the default behaviour of the voicecall-ui to show phone numbers in the calllog.
+* Better Call-Log.
+Patches the default behaviour of the voicecall-ui to show phone numbers in the calllog.
 * Better video controls. Patches the default behaviour of Gallery video player. Now, when showing video seek-bar and controls, the video is not paused. Tap a second time to minimize the video and access to share options.
 * Play/pause music with one-button headsets. A patch to mediaplayer that changes behaviour of one-button headsets: Short press pauses music, long press plays the next song.
 * Vibrate when connected. Vibrates when the connection is established.
