@@ -21,3 +21,11 @@
 [More network modes](https://openrepos.net/content/coderusofono/patch-more-network-modes)
 
 Patch for adding more network modes in settings: Any, 4G only, 4G + 3G, 3G only, 3G + 2G, 2G only
+
+[Lockscreen mediaplayer controls](https://openrepos.net/content/coderus/patch-lockscreen-mediaplayer-controls)
+
+Lockscreen patch enabling simple mediaplayer controls
+* Supporting any player via MPRIS2 interface
+* Predefined players: Jolla mediaplayer, QuasarMX, SirenSong, Daedalus, CuteSpotify
+* Tracks can be changed with gestures (if option active)
+* Showing position of playing
