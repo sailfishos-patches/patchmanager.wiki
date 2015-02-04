@@ -16,3 +16,6 @@
 * **Force 3x3 multitask grid**. A homescreen patch that force the 3x3 view of the multitask grid.
 * **Partner space at the right**. A homescreen patch put the partner space at right.
 * **Swipe feedback**. A homescreen patch that provides a feedback when swiping applications.
+
+[More network modes](https://openrepos.net/content/coderusofono/patch-more-network-modes)
+Patch for adding more network modes in settings: Any, 4G only, 4G + 3G, 3G only, 3G + 2G, 2G only
