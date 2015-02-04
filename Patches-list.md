@@ -1,0 +1,18 @@
+[Sailfishos patches (base)](https://openrepos.net/content/sfietkonstantin/sailfishos-patches-base) bundle
+* Better Call-Log. Patches the default behaviour of the voicecall-ui to show phone numbers in the calllog.
+* Better video controls. Patches the default behaviour of Gallery video player. Now, when showing video seek-bar and controls, the video is not paused. Tap a second time to minimize the video and access to share options.
+* Play/pause music with one-button headsets. A patch to mediaplayer that changes behaviour of one-button headsets: Short press pauses music, long press plays the next song.
+* Vibrate when connected. Vibrates when the connection is established.
+* Volume slider fix for control centers. A patch to settings that allows the volume slider to render correctly when embedded inside a homescreen control center.
+* Disable volume warning. A patch that disables the audio level warning required by EU legislature.
+
+[Sailfishos patches (advanced)](https://openrepos.net/content/sfietkonstantin/sailfishos-patches-advanced) bundle
+* 5x6 launcher. A homescreen patch that provides a launcher with 5 icons per row.
+* Date & Network. This patch allows to show date and network name both on the lockscreen.
+* Disable Edit Mode. Disables edit mode in the menu. You must remove this patch to re-enable. Inspired by similar adjustment for Nokia N900.
+* Title visible in edit mode. A homescreen patch that allows the title to be visible when organizing icons.
+* Control center in events view. A homescreen patch that adds a control center to the events view.
+* Force 2x2 multitask grid. A homescreen patch that force the 2x2 view of the multitask grid.
+* Force 3x3 multitask grid. A homescreen patch that force the 3x3 view of the multitask grid.
+* Partner space at the right. A homescreen patch put the partner space at right.
+* Swipe feedback. A homescreen patch that provides a feedback when swiping applications.
