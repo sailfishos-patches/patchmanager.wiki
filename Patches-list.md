@@ -7,6 +7,7 @@
 * **Disable volume warning**. A patch that disables the audio level warning required by EU legislature.
 
 [Sailfishos patches (advanced)](https://openrepos.net/content/sfietkonstantin/sailfishos-patches-advanced) bundle
+
 * **5x6 launcher**. A homescreen patch that provides a launcher with 5 icons per row.
 * **Date & Network**. This patch allows to show date and network name both on the lockscreen.
 * **Disable Edit Mode**. Disables edit mode in the menu. You must remove this patch to re-enable. Inspired by similar adjustment for Nokia N900.
