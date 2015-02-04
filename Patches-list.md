@@ -67,3 +67,17 @@ Patch adding controls to eventsview page. This version contains settings applet 
 Patch for SailfishOS 1.1.1.27 returning old loading application cover without spinning circle.
 
 [Enable alphanumeric devicelock in settings](https://openrepos.net/content/coderus/patch-enable-alphanumeric-devicelock-settings)
+
+Patch for SailfishOS 1.1.1.27 only, enabling and fixing (not proper, just workaround) alphanumeric input in devicelock settings.
+
+[Sailfish Browser text selection patch](https://openrepos.net/content/coderus/patch-sailfish-browser-text-selection-patch)
+
+sailfish-browser patch enabling text selection on page
+
+[Maths in Alarm](https://openrepos.net/content/eugenio/patch-maths-alarm)
+
+This simple patch adds to the Alarm user interface a simple Maths question, that you need to resolve to make the alarm dismiss for good.
+
+[Dialer Keypad on by default](https://openrepos.net/content/eugenio/patch-dialer-keypad-default)
+
+This really simple (one line!) patch modifes the Phone application to open the Dialer Keypad by default. 
