@@ -29,3 +29,41 @@ Lockscreen patch enabling simple mediaplayer controls
 * Predefined players: Jolla mediaplayer, QuasarMX, SirenSong, Daedalus, CuteSpotify
 * Tracks can be changed with gestures (if option active)
 * Showing position of playing
+
+[Move camera device settings to front](https://openrepos.net/content/coderus/patch-move-camera-device-settings-front)
+
+Simple patch adding fromt/back camera button to front window instead of exposure settings location.
+
+[MeeCast on LockScreen](https://openrepos.net/content/vasvlad/meecast-lockscreen)
+
+Adding real widget component to lockscreen. Working with latest MeeCast + daemon
+
+[Battery StatusBar on Lockscreen](https://openrepos.net/content/billyhalley/patch-battery-statusbar-lockscreen)
+
+This patch displays a simple status bar on the Lockscreen showing the battery charge.
+
+[Disable glass avatar](https://openrepos.net/content/coderus/patch-disable-glass-avatar)
+
+Simple patch for removing glass effect from avatar showing as voicecall app background while calling.
+
+[CallLog timestamps for yesterday and older entries](https://openrepos.net/content/muppis/patch-calllog-timestamps-yesterday-and-older-entries)
+
+Adds a timestamps for calllog yesterday and older entries.
+
+[Scramble lockpad buttons](https://openrepos.net/content/coderus/patch-scramble-lockpad-buttons)
+
+Devicelock patch for scrambling pin buttons
+
+[MazeLock](https://openrepos.net/content/coderus/patch-mazelock)
+
+Devicelock patch enabling MazeLock for SailfishOS
+
+[Eventsview controls. With settings applet.](https://openrepos.net/content/coderus/patch-eventsview-controls-settings-applet)
+
+Patch adding controls to eventsview page. This version contains settings applet you can use for selecting preferred behaviour of controls in eventsview.
+
+[Return old appliation loading cover](https://openrepos.net/content/coderus/patch-return-old-appliation-loading-cover)
+
+Patch for SailfishOS 1.1.1.27 returning old loading application cover without spinning circle.
+
+[Enable alphanumeric devicelock in settings](https://openrepos.net/content/coderus/patch-enable-alphanumeric-devicelock-settings)
