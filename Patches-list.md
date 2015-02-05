@@ -80,4 +80,8 @@ This simple patch adds to the Alarm user interface a simple Maths question, that
 
 [Dialer Keypad on by default](https://openrepos.net/content/eugenio/patch-dialer-keypad-default)
 
-This really simple (one line!) patch modifes the Phone application to open the Dialer Keypad by default. 
+This really simple (one line!) patch modifes the Phone application to open the Dialer Keypad by default.
+
+[Send messages with enter key](https://openrepos.net/content/nickcis/patch-send-messages-enter-key)
+
+Patch for sending messages with the enter key (for the jolla-messages app).
