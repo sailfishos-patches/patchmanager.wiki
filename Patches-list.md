@@ -85,3 +85,15 @@ This really simple (one line!) patch modifes the Phone application to open the D
 [Send messages with enter key](https://openrepos.net/content/nickcis/patch-send-messages-enter-key)
 
 Patch for sending messages with the enter key (for the jolla-messages app).
+
+[Display Sneak Peak](https://openrepos.net/content/coderus/patch-add-sneak-peak-option-display-settings)
+
+Patch for enabling Sneak Peak (Low power mode) in display settings
+
+[Wall Clock](https://openrepos.net/content/billyhalley/sailfish-patch-wall-clock)
+
+Create a wall clock accessible from the Jolla Clock, clicking on the time
+
+[Eventsview devicelock return](https://openrepos.net/content/coderus/patch-return-eventsview-after-unlocking-device)
+
+Patch for returning to evetsview after unlocking device when peeking
