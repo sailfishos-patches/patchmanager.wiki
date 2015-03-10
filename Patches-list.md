@@ -97,3 +97,80 @@ Create a wall clock accessible from the Jolla Clock, clicking on the time
 [Eventsview devicelock return](https://openrepos.net/content/coderus/patch-return-eventsview-after-unlocking-device)
 
 Patch for returning to evetsview after unlocking device when peeking
+
+[Disable background dim](https://openrepos.net/content/coderus/patch-disable-background-dim)
+
+Patch for disabling homescreen background wallpaper dimming when scrolling to bottom.
+
+[Conversation background avatar](https://openrepos.net/content/coderus/patch-conversation-background-avatar)
+
+Patch adding glass avatar to conversation background
+
+[Eventsview controls attached page](https://openrepos.net/content/coderus/patch-eventsview-controls-attached-page)
+
+Patch for adding controls settings to evetsview attached page.
+
+[Weather app cover actions](https://openrepos.net/content/nodevel/patch-weather-app-cover-actions)
+
+Patch that enhances cover actions of the new Sailfish Weather app, to closely resemble the Meecast application.
+
+[Gallery doubletap scale reset](https://openrepos.net/content/coderus/patch-gallery-doubletap-scale-reset)
+
+Patch for resetting image scale in gallery by double click.
+
+[Lock screen date in one line](https://openrepos.net/content/pichlo/patch-lock-screen-date-one-line)
+
+This patch widens the space allocated for the date string so it all fits in a single line.
+
+[Clock Start Week on Sunday](https://openrepos.net/content/abyzthomas/patch-sailfishos-clock-start-week-sunday)
+
+This patch will change the Clock week start day to Sunday for Alarms.
+
+[Launcher combined patch](https://openrepos.net/content/coderus/patch-launcher-combined-patch)
+
+Complex patch for customizing homescreen launcher. Read description.
+
+[Disable left swipe for Android apps](https://openrepos.net/content/sevanteri/patch-disable-left-swipe-android-apps)
+
+This patch disables swiping from left when Android app is running.
+
+[Calendar Show Day of Week Heading](https://openrepos.net/content/abyzthomas/patch-sailfishos-calendar-show-day-week-heading)
+
+This patch will move the day of the week heading down so it always shows on the monthly calendar view.
+
+[Calendar Show Long Date Label](https://openrepos.net/content/abyzthomas/patch-sailfishos-calendar-show-long-date-label)
+
+This patch updates the selected day label below the calendar to long day name format.
+
+[Calendar Start Week on Sunday When Heading Shown](https://openrepos.net/content/abyzthomas/patch-sailfishos-calendar-start-week-sunday-when-heading-shown)
+
+This patch will change the Calendar week start day to Sunday.
+
+[Calendar Start Week on Sunday](https://openrepos.net/content/abyzthomas/patch-sailfishos-calendar-start-week-sunday)
+
+This patch will change the Calendar week start day to Sunday.
+
+[Show month and days of the week heading in Calendar](https://openrepos.net/content/pichlo/patch-show-month-and-days-week-heading-calendar)
+
+Patch to show the month, year and days of the week heading in Calendar.
+
+[Phone UI Merge Calls](https://openrepos.net/content/abyzthomas/patch-sailfishos-phone-ui-merge-calls)
+
+This patch enables the merge calls option in the pull down menu when you have 2 active calls, allowing you to start a conference.
+
+[Disable windows shuffling](https://openrepos.net/content/coderus/patch-disable-windows-shuffling)
+
+Patch for disabling windows shuffle when activating some running application.
+
+[来电归属地](https://openrepos.net/content/birdzhang/patch-lai-dian-gui-shu-di)
+
+This is a ptach for China phone location/phone number region
+
+[中国农历](https://openrepos.net/content/birdzhang/patch-zhong-guo-nong-li)
+
+本补丁会在官方日历中添加农历显示，如图中
+后续版本将会添加节气等功能
+
+[Reduce the remorse timer](https://openrepos.net/content/pichlo/patch-reduce-remorse-timer)
+
+A set of Patchmanager patches to reduce the remorse timers to 2, 3 or 4 seconds.
