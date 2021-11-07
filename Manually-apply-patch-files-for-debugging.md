@@ -1,0 +1,39 @@
+## How to manually apply patch files per `patch` command
+
+Understand that neither the `patch` utility or any of the Patches are distributed by the Patchmanager app.  Patchmanager merely *manages* the installation (from the Web Catalog) and applying Patches by using the `patch` command to *apply* the patch file a Patch contains.
+(This is so explicitly mentioned because people keep asking how to use the “patch tool” as if it was a component of Patchmanager.  It is not!  `patch` is a standard UNIX tool completely unrelated to Patchmanager.  There are [literally 36 years](https://groups.google.com/g/mod.sources/c/xSQM63e39YY) worth of examples out there on the web on how `patch` works, use your favourite search engine to learn more.)
+
+Anyway, to **test** whether a patch works (note the `--dry-run` option switch, and there is no need to become root user per `devel-su` for this):
+
+```
+patch -p1 -d / --dry-run -i /usr/share/patchmanager/patches/(whatever_patch_directory)/unified_diff.patch
+```
+
+If errors are reported, the issue is likely caused by the `unified_diff.patch` file, hence you might report this issue to the author of that patch, or try to fix it yourself.
+
+If this initial test seems to work, you can **apply** the patch file manually (i.e., same command without `--dry-run` ):
+
+```
+devel-su patch -p1 -d / -i /usr/share/patchmanager/patches/(whatever_patch_directory)/unified_diff.patch
+```
+
+**NOTE** this will actually change system files *on disk*.  If you were to apply the patch using Patchmanager, it would *not change the patched files on disk*.  This means if you apply patch files this way, you have to take care to undo the change, especially when you intend to apply this Patch per Patchmanager later.
+
+To **remove / unapply** an applied patch, use (same as applying but with `-R` ):
+
+```
+devel-su patch -p1 -R -d / -i /usr/share/patchmanager/patches/(whatever_patch_directory)/unified_diff.patch
+```
+
+Again, this can only unapply patch files you have applied manually using the method above, NOT unapply patches applied through Patchmanager (because Patchmanager does not change the patched files on disk).
+
+#### Summary
+By testing this way you are:
+* changing system files on disk, and are responsible on undoing the chjange them or restoring the original file
+* can easily make some apps or the whole home screen, even the whole system not work [???Need to be rectified???]
+* get to keep any broken pieces [???Need to be rectified???]
+* and naturally, using the `patch` utility instead of Patchmananger does not magically make a patch files work: If a patch does not apply, it fails for a reason and no amount of “devel-su copy paste random things from the internet” will make it work.
+
+<br />
+
+Original source: https://forum.sailfishos.org/t/bugs-in-patches-for-patchmanager/8553/14
