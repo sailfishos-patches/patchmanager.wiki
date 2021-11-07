@@ -18,6 +18,8 @@ Original source: https://openrepos.net/content/coderus/patchmanager-30
 
 # Translating Patchmanager
 
+[Issue #27](https://github.com/sailfishos-patches/patchmanager/issues/27)
+
 ## Qt utilities
 
 ### Qt Linguist
