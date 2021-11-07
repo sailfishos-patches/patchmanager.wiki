@@ -16,10 +16,10 @@
 * **Sailversion**  A web page, which lists all available releases of SailfishOS at https://coderus.openrepos.net/whitesoft/sailversion
 
 ### R
-* `rpm` (in monospaced font)  Usually addresses the `rpm` command, but (ambiguously) may address the whole RPM utility.
-* **RPM**  Should only be used for addressing the RPM (RedHat Package Manager) utility, which is comprised of multiple executable files, among them the `rpm` command.  But "RPM" is very often used to denote an RPM file, aka RPM package.
-* **RPM file**  An installable file bundle for the `rpm` (RedHat Package Manager) utility.  Usually used for distributing executable files, but may bundle any kind of files.  In the context of Patchmanager used for bundling the files a Patch contains, i.e., its patch file and associated (meta-data) files.
+* `rpm` (in monospaced font)  Usually addresses the `rpm` command, but is sometimes ambiguously used to address the whole RPM utility.
+* **RPM**  Should only be used for addressing the RPM (RedHat Package Manager) utility, which is comprised of multiple executable files, among them the `rpm` command.<br />But "RPM" is very often used to denote an RPM file, aka RPM package.
+* **RPM file**  An installable file bundle for the `rpm` (RedHat Package Manager) utility.  Usually used for distributing executable files, but may bundle any kind of files.  In the context of Patchmanager mostly used as a way to bundle a patch file with its associated files and to distribute the resulting "RPM Patch", as an alternative to the WebCatalog.
 * **RPM package** Synonym for RPM file.
 
 ### W
-* **Web Catalog**  A web service, which hosts Patches and manages their upload.  Runs at Openrepos and is maintained by Andrey Kozhevnikov (CODeRUS) at https://coderus.openrepos.net/pm2/
+* **Web Catalog**  A web service, which hosts Patches and manages the upload of their contents (a patch file and associated data).  Runs at Openrepos and is maintained by Andrey Kozhevnikov (CODeRUS) at https://coderus.openrepos.net/pm2/
