@@ -1,5 +1,5 @@
 The optional Patch icon must be named main.png or main.svg, with white image elements on a black background.<br />
-Additionally a main-light.png or main-light.svg file (with black image elements on a white background) for bright ambiences can be included.
+Additionally a main-light.png or main-light.svg file (with black image elements on a white background) for bright ambiences can also be included.
 
 The image file(s) must be placed into the target directory for the Patch, for example `/usr/share/patchmanager/patches/sailfishos-patch-my-dumb-patch`
 
