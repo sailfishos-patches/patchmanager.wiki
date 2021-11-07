@@ -1,4 +1,4 @@
-## How to manually apply patch files per `patch` command
+## How to manually apply patch files for debugging
 
 Understand that neither the `patch` utility or any of the Patches are distributed by the Patchmanager app.  Patchmanager merely *manages* the installation (from the Web Catalog) and applying Patches by using the `patch` command to *apply* the patch file a Patch contains.
 (This is so explicitly mentioned because people keep asking how to use the “patch tool” as if it was a component of Patchmanager.  It is not!  `patch` is a standard UNIX tool completely unrelated to Patchmanager.  There are [literally 36 years](https://groups.google.com/g/mod.sources/c/xSQM63e39YY) worth of examples out there on the web on how `patch` works, use your favourite search engine to learn more.)
