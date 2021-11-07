@@ -19,4 +19,4 @@ Note that if you are using patchmanager to apply patches, the patch file **must*
 
 It’s probably best if you start by renaming the patch from `/usr/share/patchmanager/patches/patchname` to `/usr/share/patchmanager/patches/patchname-mine` , and edit the corresponding names in the new `patch.json` file. This way you have both the old and the new versions available and visible in patchmanager.
 
-Source: https://forum.sailfishos.org/t/bugs-in-patches-for-patchmanager/8553/15
+Original source: https://forum.sailfishos.org/t/bugs-in-patches-for-patchmanager/8553/15
