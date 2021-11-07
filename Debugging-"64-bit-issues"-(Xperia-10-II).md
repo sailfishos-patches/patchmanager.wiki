@@ -1,4 +1,4 @@
-### Issues with Patches on SailfishOS in a 64 bit variant (Xperia 10 II)
+## Issues with Patches on SailfishOS in a 64 bit variant (Xperia 10 II)
 
 Currently the majority of patches out these are developed and tested on/for 32bit systems.
 Some of them have a problem on 64bit systems where they do not apply due to library paths being different.
@@ -18,5 +18,7 @@ In the mean time, this is how to fix such a patch:
 Note that if you are using patchmanager to apply patches, the patch file **must** be named `unified_diff.patch` . No other names will work.
 
 It’s probably best if you start by renaming the patch from `/usr/share/patchmanager/patches/patchname` to `/usr/share/patchmanager/patches/patchname-mine` , and edit the corresponding names in the new `patch.json` file. This way you have both the old and the new versions available and visible in patchmanager.
+
+<br />
 
 Original source: https://forum.sailfishos.org/t/bugs-in-patches-for-patchmanager/8553/15
