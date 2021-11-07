@@ -7,6 +7,6 @@ When viewing the list of Patch in Patchmanager's main view and changing the ambi
 
 <br />
 
-Original sources:<br /> 
-https://coderus.openrepos.net/pm2/usage/<br />
-https://talk.maemo.org/showthread.php?p=1567140#post1567140
+Original sources:
+* https://coderus.openrepos.net/pm2/usage/
+* https://talk.maemo.org/showthread.php?p=1567140#post1567140
