@@ -14,7 +14,10 @@ Add property `pmTranslationLoaded` to the root object of your Patch:
 
 `pmTranslationLoaded ? qsTr("Normal text if all is okay") : "Please update patchmanager!"`
 
-Original source: https://openrepos.net/content/coderus/patchmanager-30
+Original sources
+* https://openrepos.net/content/coderus/patchmanager-30
+* https://coderus.openrepos.net/pm2/usage/
+
 
 # Translating Patchmanager
 
