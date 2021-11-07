@@ -1,3 +1,5 @@
+# Translating Patches
+
 #### Creating multilingual Patches
 
 Add appropriate `import` statement to your Patch:
@@ -13,3 +15,27 @@ Add property `pmTranslationLoaded` to the root object of your Patch:
 `pmTranslationLoaded ? qsTr("Normal text if all is okay") : "Please update patchmanager!"`
 
 Original source: https://openrepos.net/content/coderus/patchmanager-30
+
+# Translating Patchmanager
+
+## Qt utilities
+
+### Qt Linguist
+https://doc.qt.io/qt-5/linguist-manager.html
+
+#### lupdate
+https://linux.die.net/man/1/lupdate
+
+#### lrelease
+https://linux.die.net/man/1/lrelease
+
+
+## Transifex
+
+https://www.transifex.com/
+
+https://www.transifex.com/coderus/patchmanager3/
+
+https://www.transifex.com/coderus/patchmanager3/languages/
+
+https://www.transifex.com/coderus/patchmanager3/content/
