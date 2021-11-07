@@ -34,6 +34,20 @@ By testing this way you are:
 * get to keep any broken pieces [???Need to be rectified???]
 * and naturally, using the `patch` utility instead of Patchmananger does not magically make a patch files work: If a patch does not apply, it fails for a reason and no amount of “devel-su copy paste random things from the internet” will make it work.
 
+----------------------------------------------------------
+
+If trying a patch file fails, you must clean up the mess left behind before you try again!
+
+A failed patch usually leaves behind these files:
+
+```
+filename
+filename.orig
+filename.rej
+```
+
+`filename` contains the changed file *up to the point where the patch failed* (so it contains what was successfully changed).  ` filename.orig` is the unmodified, original file.  `filename.rej` contains the part of the patch which failed to apply.  If you can read the `diff` format, you can try to apply those changes manually using an editor.
+
 <br />
 
-Original source: https://forum.sailfishos.org/t/bugs-in-patches-for-patchmanager/8553/14
+Original source: https://forum.sailfishos.org/t/bugs-in-patches-for-patchmanager/8553/14 ff.
