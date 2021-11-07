@@ -1,0 +1,25 @@
+
+### D
+* **diff**  Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings.  Usually it is to be interpreted as a colloquialism among UNIX nerds for the output of the `diff` command, either on the screen or in a "diff file", but may as well address the `diff` command or a diff file, depending on the context.
+* `diff` (in monospaced font)  Denotes the `diff` command (UNIX utility).
+* **diff file**  The output of the `diff` command redirected into a file.
+
+### P
+* **Patch** (spelled with a capital "P")  A patch bundle for Patchmanager, either from the Web Catalog or installed by an RPM.  It is *always* spelled with a capital "P", because it is a name, specifically conforming to this definition.  It always contains a single patch file.
+* **patch**  Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings.  May address a Patch, the `patch` command or a patch file, depending on the context.
+* `patch` (in monospaced font)  Denotes the `patch` command (UNIX utility).
+* **patch file**  A file in the "unified diff format", which can be applied per the `patch` command.  Usually created by the `diff` command using the option switch `-u`.
+* **Patchmanager**  The app for SailfishOS these pages are for and about.  It is always spelled with a capital "P", because it is a name.
+
+### S
+* **SailfishOS**  A Linux distribution aimed at mobile devices, created and maintained by Jolla.  At GitHub we use the original spelling without a space before the "OS", although since 2015 Jolla spells it "Sailfish OS", which requires a *non-breaking space* between the "Sailfish" and "OS".  This modern spelling is problematic, because a non-breaking space cannot be entered in Markdown (e.g., here in this wiki) and is tedious to enter in a word processor or HTML (as "Sailfish&nbspOS"), but without it a line or even page break may occur between the "Sailfish" and the "OS".
+* **Sailversion**  A web page, which lists all available releases of SailfishOS at https://coderus.openrepos.net/whitesoft/sailversion
+
+### R
+* `rpm` (in monospaced font)  Usually addresses the `rpm` command, but (ambiguously) may address the whole RPM utility.
+* **RPM**  Should only be used for addressing the RPM (RedHat Package Manager) utility, which is comprised of multiple executable files, among them the `rpm` command.  But "RPM" is very often used to denote an RPM file, aka RPM package.
+* **RPM file**  An installable file bundle for the `rpm` (RedHat Package Manager) utility.  Usually used for distributing executable files, but may bundle any kind of files.  In the context of Patchmanager used for bundling the files a Patch contains, i.e., its patch file and associated (meta-data) files.
+* **RPM package** Synonym for RPM file.
+
+### W
+* **Web Catalog**  A web service, which hosts Patches and manages their upload.  Runs at Openrepos and is maintained by Andrey Kozhevnikov (CODeRUS) at https://coderus.openrepos.net/pm2/
