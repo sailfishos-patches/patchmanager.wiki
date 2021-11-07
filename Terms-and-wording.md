@@ -1,8 +1,8 @@
 
 ### D
-* **diff**  Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings.  Usually it is to be interpreted as a colloquialism among UNIX nerds for the output of the `diff` command, either on the screen or in a "diff file", but may as well address the `diff` command or a diff file, depending on the context.
+* **diff**  Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings.  Usually it is to be interpreted as a colloquialism among UNIX nerds for the output of the `diff` command, either on the screen or in a "diff file", but may as well address the `diff` command or a diff file proper, depending on the context.
 * `diff` (in monospaced font)  Denotes the `diff` command (UNIX utility).
-* **diff file**  The output of the `diff` command redirected into a file.
+* **diff file**  The output of the `diff` command redirected into a file.  It can be directly utilised by the `patch` utility to alter one or multiple, arbitrary files.
 
 ### P
 * **Patch** (spelled with a capital "P")  A patch bundle for Patchmanager, either from the Web Catalog or installed by an RPM.  It is *always* spelled with a capital "P", because it is a name, specifically conforming to this definition.  It always contains a single patch file.
