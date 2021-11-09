@@ -5,7 +5,7 @@
 * **diff file**  The output of the `diff` command redirected into a file.  It can be directly utilised by the `patch` utility to alter one or multiple, arbitrary files.
 
 ### P
-* **Patch** (spelled with a capital "P")  A patch bundle for Patchmanager, either from the Web Catalog or installed by an RPM.  It is *always* spelled with a capital "P", because it is a name, specifically conforming to this definition.  It always contains a single patch file.
+* **Patch** (spelled with a capital "P")  A patch bundle for Patchmanager, either from the Web Catalog or as an RPM.  It is *always* spelled with a capital "P", because it is a name, specifically conforming to this definition.  It always contains a single patch file and might contain additional files (metadata, icon etc.).
 * **patch**  Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings.  May address a Patch, the `patch` command or a patch file, depending on the context.
 * `patch` (in monospaced font)  Denotes the `patch` command (UNIX utility).
 * **patch file**  A file in the "unified diff format", which can be applied per the `patch` command.  Usually created by the `diff` command using the option switch `-u`.
