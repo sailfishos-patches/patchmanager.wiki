@@ -5,7 +5,7 @@
 ### D
 * **deactivate** (a Patch)  To put a Patch out of active use.  Its state term is simply "**in**active", not "deactivated" (even though one can argue that these two terms have a slightly different meaning).  Note that older versions of Patchmanager used the term "unapply" and its state term "unapplied" for this.
 * ~~**diff**~~  Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings.  Usually it is to be interpreted as a colloquialism among UNIX geeks for the output of the `diff` command, either on the screen or in a "diff file", but may as well address the `diff` command or a diff file proper, depending on the context.
-* **`diff`** (in monospaced font)  Denotes the `diff` command (UNIX utility).
+* **`diff`** [in monospaced font]  Denotes the `diff` command (UNIX utility).
 * **diff file**  The output of the `diff` command redirected into a file.  It can be directly utilised by the `patch` utility to alter one or multiple, arbitrary files.
 
 ### I
@@ -16,7 +16,7 @@
 * **Patch** (spelled with a capital "P")  A patch bundle for Patchmanager, either from the Web Catalog or as an RPM.  It is *always* spelled with a capital "P", because it is a name, specifically conforming to this definition.  It always contains a single patch file and might contain additional files (metadata, icon etc.).
 * **Patch RPM**  Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from the Web Catalog.  "Patch RPM" is a synonym to "RPM Patch".
 * ~~**patch**~~  Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings.  May address a Patch, the `patch` command or a patch file, depending on the context.
-* **`patch`** (in monospaced font)  Denotes the `patch` command (UNIX utility).
+* **`patch`** [in monospaced font]  Denotes the `patch` command (UNIX utility).
 * **patch file**  A file in the "unified diff format", which can be applied per the `patch` command.  Usually created by the `diff` command using the option switch `-u`.
 * **Patchmanager**  The app for SailfishOS these pages are for and about.  It is always spelled with a capital "P", because it is a name.
 * *Punctuation marks* [their usage and meaning]
@@ -26,7 +26,7 @@
 
 ### R
 * **remove** (a Patch)  Deleting a Patch (i.e., all its locally deployed components) from a device. 
-* **`rpm`** (in monospaced font)  Usually addresses the `rpm` command, but is sometimes ambiguously used to address the whole RPM utility.
+* **`rpm`** [in monospaced font]  Usually addresses the `rpm` command, but is sometimes ambiguously used to address the whole RPM utility.
 * **RPM**  Should only be used for addressing the RPM (RedHat Package Manager) utility, which is comprised of multiple executable files, among them the `rpm` command.<br />But "RPM" is very often used to denote an RPM file, aka RPM package.
 * **RPM file**  An installable file bundle for the `rpm` (RedHat Package Manager) utility.  Usually used for distributing executable files, but may bundle any kind of files.  In the context of Patchmanager mostly used as a way to bundle a patch file with its associated files and to distribute the resulting "RPM Patch", as an alternative to the WebCatalog.
 * **RPM package** Synonym for RPM file.
