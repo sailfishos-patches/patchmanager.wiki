@@ -27,8 +27,8 @@
 ### R
 * **remove** (a Patch)  Deleting a Patch (i.e., all its locally deployed components) from a device. 
 * **`rpm`** [in monospaced font]  Usually addresses the `rpm` command, but is sometimes ambiguously used to address the whole RPM utility.
-* **RPM**  Should only be used for addressing the RPM (RedHat Package Manager) utility, which is comprised of multiple executable files, among them the `rpm` command.<br />But "RPM" is very often used to denote an RPM file, aka RPM package.
-* **RPM file**  An installable file bundle for the `rpm` (RedHat Package Manager) utility.  Usually used for distributing executable files, but may bundle any kind of files.  In the context of Patchmanager mostly used as a way to bundle a patch file with its associated files and to distribute the resulting "RPM Patch", as an alternative to the WebCatalog.
+* **RPM**  Should only be used for addressing the RPM (RedHat Package Manager) utility, which is comprised of multiple executable files, among them the `rpm` command.  But in practice "RPM" is very often used to denote an RPM file, aka RPM package.
+* **RPM file**  An installable file bundle for the `rpm` (RedHat Package Manager) utility.  Usually used for distributing executable files, but may bundle any kind of files.  In the context of Patchmanager mostly used as a way to bundle a patch file with its associated files and to distribute the resulting "RPM Patch", as an alternative to the Web Catalog.
 * **RPM package** Synonym for RPM file.
 * **RPM Patch**  Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from the Web Catalog.  "RPM Patch" is a synonym to "Patch RPM".
 
