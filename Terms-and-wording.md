@@ -21,7 +21,7 @@
 * **Patchmanager**  The app for SailfishOS these pages are for and about.  It is always spelled with a capital "P", because it is a name.
 * *Punctuation marks* [their usage and meaning]
   * Full sentences which include a verb must end with a full stop ("**.**").  It must be omitted for phrases which are not real sentences.
-  * The exclamation mark ("**!**") shall solely be used for full sentences, which indicate that something went wrong (denoting failures, errors etc.).  Do not use it for simply emphasising a statement.
+  * The exclamation mark ("**!**") shall solely be used to conclude full sentences, which indicate that something went wrong (denoting failures, errors etc.).  Do not use it for simply emphasising a statement.
   * The ellipsis character ("**…**") denotes that a new window, page or view will be opened.  Do not use it or its improper substitution by three full stop characters ("**. . .**") for indicating "continuing" or "wait a while".
 
 ### R
