@@ -13,7 +13,7 @@
 * **install** (a Patch)  Addresses the process of downloading and installing a Patch, after which it is locally deployed on the device but not yet active.
 
 ### P
-* **Patch** (spelled with a capital "P")  A patch bundle for Patchmanager, either from the Web Catalog or as an RPM.  It is *always* spelled with a capital "P", because it is a name, specifically conforming to this definition.  It always contains a single patch file and might contain additional files (metadata, icon etc.).
+* **Patch** [spelled with a capital "P"]  A patch bundle for Patchmanager, either from the Web Catalog or as an RPM.  It is *always* spelled with a capital "P", because it is a name, specifically conforming to this definition.  It always contains a single patch file and might contain additional files (metadata, icon etc.).
 * **Patch RPM**  Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from the Web Catalog.  "Patch RPM" is a synonym to "RPM Patch".
 * ~~**patch**~~  Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings.  May address a Patch, the `patch` command or a patch file, depending on the context.
 * **`patch`** [in monospaced font]  Denotes the `patch` command (UNIX utility).
