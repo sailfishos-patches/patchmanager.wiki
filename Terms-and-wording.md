@@ -22,7 +22,7 @@
 * *Punctuation marks* [their usage and meaning]
   * Full sentences which include a verb must end with a full stop ("**.**").  It must be omitted for phrases which are not real sentences.
   * The exclamation mark ("**!**") shall solely be used for full sentences, which indicate that something went wrong (denoting failures, errors etc.).  Do not use it for simply emphasising a statement.
-  * <sub>The ellipsis character ("**…**") denotes that a new window, page or view is going to open.  Do not use it or its improper substitution by three full stop characters ("**. . .**") for indicating "continuing" or "wait a while".
+  * The ellipsis character ("**…**") denotes that a new window, page or view will open.  Do not use it or its improper substitution by three full stop characters ("**. . .**") for indicating "continuing" or "wait a while".
 
 ### R
 * **remove** (a Patch)  Deleting a Patch (i.e., all its locally deployed components) from a device. 
