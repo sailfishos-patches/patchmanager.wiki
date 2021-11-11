@@ -14,7 +14,7 @@
 
 ### P
 * **Patch** [spelled with a capital "P"]  A patch bundle for Patchmanager, either from the Web Catalog or as an RPM.  It is *always* spelled with a capital "P", because it is a name, specifically conforming to this definition.  It always contains a single patch file and might contain additional files (metadata, icon etc.).
-* **Patch RPM**  Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from the Web Catalog.  "Patch RPM" is a synonym to "RPM Patch".
+* **Patch RPM**  Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from the Web Catalog.  "Patch RPM" is a synonym for "RPM Patch".
 * ~~**patch**~~  Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings.  May address a Patch, the `patch` command or a patch file, depending on the context.
 * **`patch`** [in monospaced font]  Denotes the `patch` command (UNIX utility).
 * **patch file**  A file in the "unified diff format", which can be applied per the `patch` command.  Usually created by the `diff` command using the option switch `-u`.
@@ -30,7 +30,7 @@
 * **RPM**  Should only be used for addressing the RPM (RedHat Package Manager) utility, which is comprised of multiple executable files, among them the `rpm` command.  But in practice "RPM" is very often used to denote an RPM file, aka RPM package.
 * **RPM file**  An installable file bundle for the `rpm` (RedHat Package Manager) utility.  Usually used for distributing executable files, but may bundle any kind of files.  In the context of Patchmanager mostly used as a way to bundle a patch file with its associated files and to distribute the resulting "RPM Patch", as an alternative to the Web Catalog.
 * **RPM package** Synonym for RPM file.
-* **RPM Patch**  Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from the Web Catalog.  "RPM Patch" is a synonym to "Patch RPM".
+* **RPM Patch**  Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from the Web Catalog.  "RPM Patch" is a synonym for "Patch RPM".
 
 
 ### S
