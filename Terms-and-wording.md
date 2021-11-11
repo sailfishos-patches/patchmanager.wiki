@@ -6,7 +6,7 @@
 * **deactivate** (a Patch)  To put a Patch out of active use.  Its state term is simply "**in**active", not "deactivated" (even though one can argue that these two terms have a slightly different meaning).  Note that older versions of Patchmanager used the term "unapply" and its state term "unapplied" for this.
 * ~~**diff**~~  Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings.  Usually it is to be interpreted as a colloquialism among UNIX geeks for the output of the `diff` command, either on the screen or in a "diff file", but may as well address the `diff` command or a diff file proper, depending on the context.
 * **`diff`** [in monospaced font]  Denotes the `diff` command (UNIX utility).
-* **diff file**  The output of the `diff` command redirected into a file.  It can be directly utilised by the `patch` utility to alter one or multiple, arbitrary files.
+* **diff file**  The output of the `diff` command redirected to a file.  It can be directly utilised by the `patch` utility to alter one or multiple, arbitrary files.
 
 ### I
 * **inactive** (Patch)  A Patch, which is installed, but not in use.  Note that older versions of Patchmanager used the (problematic) term "unapplied" for this.
