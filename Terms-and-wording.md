@@ -43,4 +43,4 @@
 
 ### W
 * **Web Catalog**  A web service, which hosts Patches and manages the upload of their contents (a patch file and associated data).  Runs at Openrepos and is maintained by Andrey Kozhevnikov (CODeRUS) at https://coderus.openrepos.net/pm2/
-* **Web Catalog Patch**  Explicitly denotes a Patch from the Web Catalog in contrast to a Patch packaged as an RPM file.
+* **Web Catalog Patch**  Explicitly denotes a Patch from the Web Catalog in contrast to a Patch packaged as an RPM file.  But rather use "Patch from the Web Catalog" to express that.
