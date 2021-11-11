@@ -14,7 +14,8 @@
 
 ### P
 * **Patch** (spelled with a capital "P")  A patch bundle for Patchmanager, either from the Web Catalog or as an RPM.  It is *always* spelled with a capital "P", because it is a name, specifically conforming to this definition.  It always contains a single patch file and might contain additional files (metadata, icon etc.).
-* **patch**  Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings.  May address a Patch, the `patch` command or a patch file, depending on the context.
+* **Patch RPM**  Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from the Web Catalog.  "Patch RPM" is a synonym to "RPM Patch".
+* ~~**patch**~~  Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings.  May address a Patch, the `patch` command or a patch file, depending on the context.
 * **`patch`** (in monospaced font)  Denotes the `patch` command (UNIX utility).
 * **patch file**  A file in the "unified diff format", which can be applied per the `patch` command.  Usually created by the `diff` command using the option switch `-u`.
 * **Patchmanager**  The app for SailfishOS these pages are for and about.  It is always spelled with a capital "P", because it is a name.
@@ -29,6 +30,8 @@
 * **RPM**  Should only be used for addressing the RPM (RedHat Package Manager) utility, which is comprised of multiple executable files, among them the `rpm` command.<br />But "RPM" is very often used to denote an RPM file, aka RPM package.
 * **RPM file**  An installable file bundle for the `rpm` (RedHat Package Manager) utility.  Usually used for distributing executable files, but may bundle any kind of files.  In the context of Patchmanager mostly used as a way to bundle a patch file with its associated files and to distribute the resulting "RPM Patch", as an alternative to the WebCatalog.
 * **RPM package** Synonym for RPM file.
+* **RPM Patch**  Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from the Web Catalog.  "RPM Patch" is a synonym to "Patch RPM".
+
 
 ### S
 * **SailfishOS**  A Linux distribution aimed at mobile devices, created and maintained by Jolla.  At GitHub we use the original spelling without a space before the "OS", although since 2015 Jolla spells it "Sailfish OS", which requires a *non-breaking space* between the "Sailfish" and "OS".  This modern spelling is problematic, because a non-breaking space cannot be entered in Markdown (e.g., here in this wiki) and is tedious to enter in a word processor or HTML (as "Sailfish&nbspOS"), but without it a line or even page break may occur between the "Sailfish" and the "OS".
@@ -40,3 +43,4 @@
 
 ### W
 * **Web Catalog**  A web service, which hosts Patches and manages the upload of their contents (a patch file and associated data).  Runs at Openrepos and is maintained by Andrey Kozhevnikov (CODeRUS) at https://coderus.openrepos.net/pm2/
+* **Web Catalog Patch**  Explicitly denotes a Patch from the Web Catalog in contrast to a Patch packaged as an RPM file.
