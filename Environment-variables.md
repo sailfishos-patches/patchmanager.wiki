@@ -4,4 +4,4 @@ Useful environment variables:
 
 `PM_PRELOAD_DEBUG=1`  Enables additional output to stderr for the preload plugin
 
-`DISABLE_MANGLING` Disables conversion from/to 32 or 64bit library paths in the `pm_apply` script. Used internally by the PM daemon to pass the configuration to disable this to the script environment.
+`DISABLE_MANGLING=1` Disables conversion from/to 32 or 64bit library paths in the `pm_apply` script. Used internally by the PM daemon to pass the configuration to disable this to the script environment.
