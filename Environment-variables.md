@@ -1,4 +1,4 @@
-#### Environment variables Patchmanager uses
+### Environment variables Patchmanager uses
 Note that these variables must be emptied (e.g., per `export ENVIRONMENT_VARIABLE=""`; or unset (per `unset ENVIRONMENT_VARIABLE`), but that bears some caveats) to be disabled after being set, because any value enables them (i.e., the "1" below is only an example value).
 * `NO_PM_PRELOAD=1`  Disables the preload plug-in from filtering calls [???, i.e. the original, unpatched files are executed???].
 * `PM_PRELOAD_DEBUG=1`  Enables additional output to stderr for the preload plug-in.
