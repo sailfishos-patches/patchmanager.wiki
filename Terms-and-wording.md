@@ -118,13 +118,13 @@ A web page, which lists all available releases of SailfishOS at https://coderus.
 
 ## U
 
-#### ~~uninstall~~
-(a Patch)<br />
-Awkward IT-term, the proper term is "remove", which is also the term which superseded "~~uninstall~~" for Patchmanager.
-
 #### ~~unapply~~
 (a Patch)<br />
 Superseded by "deactivate", because "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic on a couple of other languages.
+
+#### ~~uninstall~~
+(a Patch)<br />
+Awkward IT-term, the proper term is "remove", which is also the term which superseded "~~uninstall~~" for Patchmanager.
 
 
 ## W
