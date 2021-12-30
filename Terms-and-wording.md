@@ -45,7 +45,7 @@ Note that older versions of Patchmanager used the problematic term "~~unapplied~
 Addresses the process of downloading and installing a Patch, after which it is locally deployed on the device but not yet active.
 
 
-### P
+## P
 
 #### ~~patch~~
 Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings: May address a Patch, the `patch` command or a patch file, depending on the context.
