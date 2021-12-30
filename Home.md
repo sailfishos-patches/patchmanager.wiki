@@ -1,7 +1,6 @@
 ### Finished pages
 
-These are the pages in the Patchmanager Wiki, which are finished in terms of formatting and content.<br/>
-That does not imply that they cannot extended or enhanced.
+These are the pages in the Patchmanager Wiki, which are finished in terms of formatting and content.  Note that this does not imply that they cannot extended or enhanced.
 * [**Environment variables**](https://github.com/sailfishos-patches/patchmanager/wiki/Environment-variables)
 * [**Terms and wording**](https://github.com/sailfishos-patches/patchmanager/wiki/Terms-and-wording)
 
