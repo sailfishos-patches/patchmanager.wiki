@@ -1,4 +1,4 @@
-## Patchmanager-specific environment variables
+### Patchmanager-specific environment variables
 Note that to disable one of these variables after being set, it must be emptied (e.g., per `export ENVIRONMENT_VARIABLE=""`; or unset, but that bears some caveats), because any value enables them (i.e., the "1" below is only an example value).
 
 ##### NO_PM_PRELOAD
