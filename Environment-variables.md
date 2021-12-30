@@ -4,7 +4,7 @@ Note that these variables must be emptied (e.g., per `export ENVIRONMENT_VARIABL
 #### NO_PM_PRELOAD
 `NO_PM_PRELOAD=1`  Disables the preload plug-in from filtering calls [???, i.e. the original, unpatched files are executed???].
 
-#### NO_PM_PRELOAD
+#### PM_PRELOAD_DEBUG
 `PM_PRELOAD_DEBUG=1`  Enables additional output to stderr for the preload plug-in.
 
 #### DISABLE_MANGLING
