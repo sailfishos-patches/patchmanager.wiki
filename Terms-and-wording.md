@@ -9,7 +9,7 @@ Also note that this is completely unrelated to "install".
 
 #### ~~apply~~
 (a Patch)<br />
-Superseded by "activate", because its antonym ("counterterm") "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic on a couple of other languages.
+Superseded by "activate", because its antonym ("counterterm") "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic in a couple of other languages.
 
 
 ## D
@@ -119,7 +119,7 @@ A Linux distribution aimed at mobile devices, created and maintained by Jolla.<b
 At GitHub we use the original spelling without a space before the "OS", although since 2015 Jolla spells it "Sailfish OS", which requires a *non-breaking space* between the "Sailfish" and "OS".  This modern spelling is problematic, because a non-breaking space cannot be entered in Markdown (e.g., here in this wiki) and is tedious to enter in a word processor or HTML (as "Sailfish&nbspOS"), but without it a line break or even a page break may occur between the "Sailfish" and the "OS".
 
 #### ~~SailfishOS:Chum~~
-Ambiguous term, may address the SailfishOS:Chum client app, the SailfishOS:Chum infrastructure (documentation, guidance, rules and issue tracker) or the SailfishOS:Chum OBS-repository.
+Ambiguous term, may address the SailfishOS:Chum client app, the SailfishOS:Chum infrastructure (documentation, guidance, rules and issue tracker) or the SailfishOS:Chum community repository.
 
 #### SailfishOS:Chum community repository
 Addresses https://build.sailfishos.org/project/show/sailfishos:chum and its staging repository https://build.sailfishos.org/project/show/sailfishos:chum:testing
