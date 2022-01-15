@@ -121,15 +121,15 @@ At GitHub we use the original spelling without a space before the "OS", although
 #### ~~SailfishOS:Chum~~
 Ambiguous term, may address the SailfishOS:Chum client app, the SailfishOS:Chum infrastructure (documentation, guidance and rules) or the SailfishOS:Chum OBS-repository.
 
+#### SailfishOS:Chum community repository
+https://build.sailfishos.org/project/show/sailfishos:chum and its staging repository https://build.sailfishos.org/project/show/sailfishos:chum:testing
+
 #### SailfishOS:Chum client app
-https://chumrpm.netlify.app/<br />
-https://github.com/sailfishos-chum/sailfishos-chum-gui
+A full-featured GUI-client and a minimalistic helper RPM (which solely provides a local repository configuration) for utilising the SailfishOS:Chum repository are available for easy installation at https://chumrpm.netlify.app/<br />
+These two packages are also available at https://github.com/sailfishos-chum/sailfishos-chum-gui respectively https://github.com/sailfishos-chum/sailfishos-chum
 
 #### SailfishOS:Chum infrastructure
-https://github.com/sailfishos-chum/main#sailfish-os-community-repositories-documentation-and-issues
-
-#### SailfishOS:Chum OBS-repository
-https://build.sailfishos.org/project/show/sailfishos:chum
+For SailfishOS:Chum's documentation, guidance, rules and issue tracker, see https://github.com/sailfishos-chum/main#sailfish-os-community-repositories-documentation-and-issues
 
 #### Sailversion
 A web page, which lists all available releases of SailfishOS at https://coderus.openrepos.net/whitesoft/sailversion
