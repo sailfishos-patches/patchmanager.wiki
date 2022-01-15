@@ -45,6 +45,12 @@ Note that older versions of Patchmanager used the problematic term "~~unapplied~
 Addresses the process of downloading and installing a Patch, after which it is locally deployed on the device but not yet active.
 
 
+## O
+
+#### OpenRepos
+This is the correct spelling of the community platform for hosting package repositories at [https://openrepos.net/](https://openrepos.net/), according to [its logo](https://openrepos.net/).
+
+
 ## P
 
 #### ~~patch~~
