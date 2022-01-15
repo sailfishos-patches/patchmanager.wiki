@@ -119,10 +119,10 @@ A Linux distribution aimed at mobile devices, created and maintained by Jolla.<b
 At GitHub we use the original spelling without a space before the "OS", although since 2015 Jolla spells it "Sailfish OS", which requires a *non-breaking space* between the "Sailfish" and "OS".  This modern spelling is problematic, because a non-breaking space cannot be entered in Markdown (e.g., here in this wiki) and is tedious to enter in a word processor or HTML (as "Sailfish&nbspOS"), but without it a line break or even a page break may occur between the "Sailfish" and the "OS".
 
 #### ~~SailfishOS:Chum~~
-Ambiguous term, may address the SailfishOS:Chum client app, the SailfishOS:Chum infrastructure (documentation, guidance and rules) or the SailfishOS:Chum OBS-repository.
+Ambiguous term, may address the SailfishOS:Chum client app, the SailfishOS:Chum infrastructure (documentation, guidance, rules and issue tracker) or the SailfishOS:Chum OBS-repository.
 
 #### SailfishOS:Chum community repository
-https://build.sailfishos.org/project/show/sailfishos:chum and its staging repository https://build.sailfishos.org/project/show/sailfishos:chum:testing
+Addresses https://build.sailfishos.org/project/show/sailfishos:chum and its staging repository https://build.sailfishos.org/project/show/sailfishos:chum:testing
 
 #### SailfishOS:Chum client app
 A full-featured GUI-client and a minimalistic helper RPM (which solely provides a local repository configuration) for utilising the SailfishOS:Chum repository are available for easy installation at https://chumrpm.netlify.app/<br />
