@@ -122,8 +122,8 @@ At GitHub we use the original spelling without a space before the "OS", although
 Ambiguous term, may address the SailfishOS:Chum client app, the SailfishOS:Chum infrastructure (documentation, guidance and rules) or the SailfishOS:Chum OBS-repository.
 
 #### SailfishOS:Chum client app
+https://chumrpm.netlify.app/<br />
 https://github.com/sailfishos-chum/sailfishos-chum-gui
-https://chumrpm.netlify.app/
 
 #### SailfishOS:Chum infrastructure
 https://github.com/sailfishos-chum/main#sailfish-os-community-repositories-documentation-and-issues
