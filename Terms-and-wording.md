@@ -139,7 +139,7 @@ A web page, which lists all available releases of SailfishOS at https://coderus.
 
 #### ~~unapply~~
 (a Patch)<br />
-Superseded by "deactivate", because "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic on a couple of other languages.
+Superseded by "deactivate", because "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic in a couple of other languages.
 
 #### ~~uninstall~~
 (a Patch)<br />
