@@ -116,7 +116,7 @@ Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from t
 
 #### SailfishOS
 A Linux distribution aimed at mobile devices, created and maintained by Jolla.<br />
-At GitHub we use the original spelling without a space before the "OS", although since 2015 Jolla spells it "Sailfish OS", which requires a *non-breaking space* between the "Sailfish" and "OS".  This modern spelling is problematic, because a non-breaking space cannot be entered in Markdown (e.g., here in this wiki) and is tedious to enter in a word processor or HTML (as "Sailfish&nbspOS"), but without it a line break or even a page break may occur between the "Sailfish" and the "OS".
+At GitHub we use the original spelling without a space before the "OS", although since 2015 Jolla spells it "Sailfish OS", which requires a *non-breaking space* between the "Sailfish" and "OS".  This modern spelling is problematic, because a non-breaking space cannot be entered in Markdown (e.g., here in this wiki) and is tedious to enter in a word processor or HTML (as "Sailfish&nbsp;OS"), but without it a line break or even a page break may occur between the "Sailfish" and the "OS".
 
 #### ~~SailfishOS:Chum~~
 Ambiguous term, may address the SailfishOS:Chum client app, the SailfishOS:Chum infrastructure (documentation, guidance, rules and issue tracker) or the SailfishOS:Chum community repository.
