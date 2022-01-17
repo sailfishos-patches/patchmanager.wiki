@@ -1,4 +1,4 @@
-## 0 to 9
+## 0 - 9
 
 #### 32-bit
 (CPU architecture or software binary, i.e., executable)
