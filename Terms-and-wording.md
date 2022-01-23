@@ -18,7 +18,7 @@ Not spelled "64bit" or "64 bit".  This distinguishes it clearly from e.g., "64 b
 (a Patch)<br />
 To put a Patch into active use.<br />
 Its state term is simply "active", not "activated" (even though one can argue that these two terms have a slightly different meaning).<br />
-Note that older versions of Patchmanager used the term "~~apply~~" and its state term "~~applied~~" for this.
+Note that older versions of Patchmanager used the term "~~apply~~" and its state term "~~applied~~" for this.<br />
 Also note that this is completely unrelated to "install", but related to "enable".
 
 #### ~~apply~~
