@@ -19,7 +19,7 @@ Not spelled "64bit" or "64 bit".  This distinguishes it clearly from e.g., "64 b
 To put a Patch into active use.<br />
 Its state term is simply "active", not "activated" (even though one can argue that these two terms have a slightly different meaning).<br />
 Note that older versions of Patchmanager used the term "~~apply~~" and its state term "~~applied~~" for this.
-Also note that this is completely unrelated to "install".
+Also note that this is completely unrelated to "install", but related to "enable".
 
 #### ~~apply~~
 (a Patch)<br />
@@ -32,7 +32,8 @@ Superseded by "activate", because its antonym ("counterterm") "~~unapply~~" and 
 (a Patch)<br />
 To put a Patch out of active use.<br />
 Its state term is simply "**in**active", not "deactivated" (even though one can argue that these two terms have a slightly different meaning).<br />
-Note that older versions of Patchmanager used the problematic term "~~unapply~~" and its state term "~~unapplied~~" for this.
+Note that older versions of Patchmanager used the problematic term "~~unapply~~" and its state term "~~unapplied~~" for this.<br />
+Also note that this is completely unrelated to "remove", but related to "disable".
 
 #### ~~diff~~
 Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings.<br />
@@ -45,6 +46,19 @@ Denotes the `diff` command (UNIX utility).
 #### diff file
 The output of the `diff` command redirected to a file.<br />
 It can be directly utilised by the `patch` utility to alter one or multiple, arbitrary files.
+
+#### disable
+(a Patch)<br />
+Marking a Patch as inactive.<br />
+See also "deactivate", which denotes the technical process of putting a Patch out of use, while "disable" denotes the user interaction.
+
+
+## E
+
+#### enable
+(a Patch)<br />
+Marking a Patch as active.<br />
+See also "activate", which denotes the technical process of putting a Patch into use, while "enable" denotes the user interaction.
 
 
 ## I
