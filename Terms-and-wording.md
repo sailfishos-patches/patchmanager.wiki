@@ -150,7 +150,7 @@ For Patchmanager at GitHub and OpenRepos the original spelling without a space b
 Ambiguous term, may address the SailfishOS:Chum client app, the SailfishOS:Chum infrastructure (documentation, guidance, rules and issue tracker) or the SailfishOS:Chum community repository.
 
 #### SailfishOS:Chum community repository
-Addresses the SailfishOS:Chum community repository at [https://build.sailfishos.org/project/show/sailfishos:chum](https://build.sailfishos.org/project/show/sailfishos:chum), sometimes including its staging repository "SailfishOS:Chum testing repository" at [https://build.sailfishos.org/project/show/sailfishos:chum:testing](https://build.sailfishos.org/project/show/sailfishos:chum:testing).
+Addresses the SailfishOS:Chum community repository at [https://build.merproject.org/project/show/sailfishos:chum](https://build.merproject.org/project/show/sailfishos:chum), sometimes including its staging repository "SailfishOS:Chum testing repository" at [https://build.merproject.org/project/show/sailfishos:chum:testing](https://build.merproject.org/project/show/sailfishos:chum:testing).
 
 #### SailfishOS:Chum client app
 A full-featured GUI-client and a minimalistic helper RPM (which solely provides a local repository configuration) for utilising the SailfishOS:Chum repository are available for easy installation at [https://chumrpm.netlify.app/](https://chumrpm.netlify.app/).<br />
