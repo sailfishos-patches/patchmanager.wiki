@@ -7,7 +7,7 @@ Some of them have a problem on 64-bit systems where they do not apply due to lib
 
 See progress of [Patchmanger Issue #71](https://github.com/sailfishos-patches/patchmanager/issues/71) about this.
 
-In the mean time, this is how to fix such an patch:
+In the mean time, this is how to fix such a patch:
 
 1. Verify that the patch is actually failing due to 64bit. Inspect the patch file, if the files changed are under `/usr/lib` (usually that is `/usr/lib/qt5/qml` ), this might be the problem we are seeing.
 2. Back up the original patch file
