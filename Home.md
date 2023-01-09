@@ -2,7 +2,7 @@
 
 These are the pages in the Patchmanager Wiki, which are finished in terms of formatting and content.  Note that this does not imply that they cannot extended or enhanced.
 * [**Environment variables**](https://github.com/sailfishos-patches/patchmanager/wiki/Environment-variables)
-* [**Terms and wording**](https://github.com/sailfishos-patches/patchmanager/wiki/Terms-and-wording)
+* [**Terms and wording**](https://github.com/sailfishos-patches/patchmanager/wiki/Terms-and-wording) (a glossary)
 
 Please utilise these Wiki pages as a style and formatting reference for new pages and for reworking the "unfinished pages" listed below.
 
