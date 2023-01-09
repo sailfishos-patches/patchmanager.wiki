@@ -19,7 +19,7 @@ Not spelled "64bit" or "64 bit".  This distinguishes it clearly from e.g., "64 b
 To put a Patch into active use.<br />
 Its state term is simply "active", not "activated" (even though one can argue that these two terms have a slightly different meaning).<br />
 Note that older versions of Patchmanager used the term "~~apply~~" and its state term "~~applied~~" for this.<br />
-Also note that this is completely unrelated to "install", but related to "enable".
+Also note that this is completely unrelated to "install", but related to "enable", which denotes the user interaction of marking a Patch as disabled in order to tell Patchmanager to activate it (this can be overridden by disabling the global setting "Activate enabled Patches when booting").
 
 #### ~~apply~~
 (a Patch)<br />
@@ -30,47 +30,47 @@ Superseded by "activate", because its antonym ("counterterm") "~~unapply~~" and 
 
 #### deactivate
 (a Patch)<br />
-To put a Patch out of active use.<br />
+The technical process of putting a Patch out of active use.<br />
 Its state term is simply "**in**active", not "deactivated" (even though one can argue that these two terms have a slightly different meaning).<br />
 Note that older versions of Patchmanager used the problematic term "~~unapply~~" and its state term "~~unapplied~~" for this.<br />
-Also note that this is completely unrelated to "remove", but related to "disable".
+Also note that this is completely unrelated to "remove", but related to "disable", which denotes the user interaction of marking a Patch as disabled in order to tell Patchmanager not to activate it.
 
 #### ~~diff~~
 Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings.<br />
-Usually it is to be interpreted as a colloquialism among UNIX geeks for the output of the `diff` command, either on the screen or in a "diff file", but may as well address the `diff` command or a diff file proper, depending on the context.
+Usually it is to be interpreted as a colloquialism among UNIX geeks for the output of the `diff` command, either on the screen or in a "diff file", but may as well address the `diff` command or a "diff file" proper, depending on the context.
 
 #### `diff`
 [in monospaced font]<br />
 Denotes the `diff` command (UNIX utility).
 
 #### diff file
-The output of the `diff` command redirected to a file.<br />
+The output of the `diff` command redirected to a file.  Basically synonym to "patch file", which is the more common term.<br />
 It can be directly utilised by the `patch` utility to alter one or multiple, arbitrary files.
 
 #### disable
 (a Patch)<br />
-Marking a Patch as inactive.<br />
-See also "deactivate", which denotes the technical process of putting a Patch out of use, while "disable" denotes the user interaction.
+Marking a Patch to be inactive.<br />
+See also "deactivate", which denotes the technical process of putting a Patch out of use, while "disable" denotes the user interaction of marking a Patch to be inactive.
 
 
 ## E
 
 #### enable
 (a Patch)<br />
-Marking a Patch as active.<br />
-See also "activate", which denotes the technical process of putting a Patch into use, while "enable" denotes the user interaction.
+Marking a Patch to be activated.<br />
+See also "activate", which denotes the technical process of putting a Patch into use, while "enable" denotes the user interaction of marking a Patch to be activated.
 
 
 ## I
 
 #### inactive
 (Patch)<br />
-A Patch, which is installed, but not in use.<br />
+A Patch, which is installed, but not in use.  Either because is is not enabled by the user or the global setting "Activate enabled Patches when booting" is disabled (or both).<br />
 Note that older versions of Patchmanager used the problematic term "~~unapplied~~" for this.
 
 #### install
 (a Patch)<br />
-Addresses the process of downloading and installing a Patch, after which it is locally deployed on the device but not yet active.
+Addresses the process of downloading and installing a Patch, after which it is locally deployed on the device but disabled and hence inactive.
 
 
 ## O
@@ -90,7 +90,7 @@ Denotes the `patch` command (UNIX utility).
 
 #### patch file
 A file in the "unified diff format", which can be applied per the `patch` command.<br />
-Usually created by the `diff` command using the option switch `-u`.
+Usually created by the `diff` command using the option switch `-u`.  Basically synonym to "diff file".
 
 #### Patch
 [spelled with a capital "P"]<br />
