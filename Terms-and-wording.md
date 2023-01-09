@@ -128,12 +128,12 @@ Should only be used for addressing the RPM (RedHat Package Manager) utility, whi
 But in practice "RPM" is very often used to denote an RPM file, aka RPM package.
 
 #### RPM file
-An installable file bundle for the `rpm` (RedHat Package Manager) utility.<br />
+An installable file bundle for the RPM (RedHat Package Manager) utility.<br />
 Usually used for distributing executable files, but may bundle any kind of files.<br />
-In the context of Patchmanager mostly used as a way to bundle a patch file with its associated files and to distribute the resulting "RPM Patch", as an alternative to the Web Catalog.
+In the context of Patchmanager mostly used as a way to bundle a patch file with its associated files and to distribute the resulting "RPM Patch", as an alternative to the distribution via the Web Catalog.
 
 #### RPM package
-Synonym for RPM file.
+Synonym for "RPM file".
 
 #### RPM Patch
 Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from the Web Catalog.<br />
