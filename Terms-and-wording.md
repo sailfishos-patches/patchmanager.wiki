@@ -19,11 +19,11 @@ Not spelled "64bit" or "64 bit".  This distinguishes it clearly from e.g., "64 b
 To put a Patch into active use.<br />
 Its state term is simply "active", not "activated" (even though one can argue that these two terms have a slightly different meaning).<br />
 Note that older versions of Patchmanager used the term "~~apply~~" and its state term "~~applied~~" for this.<br />
-Also note that this is completely unrelated to "install", but related to "enable", which denotes the user interaction of marking a Patch as disabled in order to tell Patchmanager to activate it (this can be overridden by disabling the global setting "Activate enabled Patches when booting").
+Also note that this is completely unrelated to "install", but related to "enable", which denotes the user interaction of marking a Patch as enabled in order to tell Patchmanager to activate it (this can be overridden by disabling the global setting "Activate enabled Patches when booting").
 
 #### ~~apply~~
 (a Patch)<br />
-Superseded by "activate", because its antonym ("counterterm") "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic in a couple of other languages.
+Superseded by "activate", because its antonym ("counter-term") "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic in a couple of other languages.
 
 
 ## D
