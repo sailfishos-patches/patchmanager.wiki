@@ -109,7 +109,7 @@ Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from t
 
 #### *Punctuation marks* 
 [their usage and meaning in the UI (user interface)]:
-  * Full sentences which include a verb must end with a full stop ("**.**").<br />It must be omitted for phrases which are not real sentences.
+  * Full sentences which include a verb shall end with a full stop ("**.**"), except for pulley menu entries.<br />It must be omitted for phrases which are not real sentences, e.g., lacking a verb or object.
   * The exclamation mark ("**!**") shall solely be used to conclude full sentences, which indicate that something went wrong (denoting failures, errors etc.).<br />Do not use it for simply emphasising a statement.
   * The ellipsis character ("**…**") denotes that a new window, page or view will be opened.<br />Do not use it or its improper substitution by three full stop characters ("**. . .**") for indicating "continuing" or "wait a while".
 
