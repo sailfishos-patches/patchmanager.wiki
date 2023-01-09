@@ -113,7 +113,7 @@ Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from t
   * The exclamation mark ("**!**") shall solely be used to conclude full sentences, which indicate that something went wrong (denoting failures, errors etc.).<br />Do not use it for simply emphasising a statement.
   * The ellipsis character ("**…**") denotes that a new window, page or view will be opened.<br />Do not use it or its improper substitution by three full stop characters ("**. . .**") for indicating "continuing" or "wait a while".
 
-<sup>Note that outside of the UI (user interface) these punctuation marks might be used much more freely, e.g., in technical documentation, comments in source code etc.</sup>
+<sup>Note that outside of the UI (user interface) these punctuation marks might be used more freely, e.g., in technical documentation, comments in source code etc.</sup>
 
 ## R
 
