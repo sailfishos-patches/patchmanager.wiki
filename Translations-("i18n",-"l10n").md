@@ -1,6 +1,10 @@
 # Translating Patches
 
-#### Creating multilingual Patches
+### Terms and wording
+
+Do mind the definitions on the [Terms and wording](https://github.com/sailfishos-patches/patchmanager/wiki/Terms-and-wording) wiki page.  These comprehensive definitions (in English) might also be helpful to properly determine the corresponding terms in other languages.
+
+### Creating multilingual Patches
 
 Add appropriate `import` statement to your Patch:
 
