@@ -18,13 +18,13 @@ Not spelled "64bit" or "64 bit".  This distinguishes it clearly from e.g., "64 b
 (a Patch)<br />
 To put a Patch into active use.<br />
 Its state term is simply "active", not "activated" (even though one can argue that these two terms have a slightly different meaning).<br />
-Note that Patchmanager before v3.2.1 used the term "~~apply~~" and its state term "~~applied~~" for this.<br />
+Note that Patchmanager before v3.2.1 used the term "~~apply~~" and its state term "~~applied~~" for this and also for "enable" / "enabled".<br />
 Also note that this is completely unrelated to "install", but related to "enable", which denotes the user interaction of marking a Patch as enabled in order to tell Patchmanager to activate it (this can be overridden by disabling the global setting "Activate enabled Patches when booting").
 
 #### ~~apply~~
 (a Patch)<br />
 Superseded by "activate", because its antonym ("counter-term") "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic in a couple of other languages.<br />
-Note that outside of the UI (user interface) the term "to apply a patch file" (but not a "Patch"!) is a common technical phrase, which might be used in technical documentation, comments in source code etc.
+<sub>Note that outside of the UI (user interface) the term "to apply a patch file" (but not a "Patch"!) is a common technical phrase, which might be used in technical documentation, comments in source code etc.</sub>
 
 
 ## D
@@ -38,7 +38,7 @@ Also note that this is completely unrelated to "remove", but related to "disable
 
 #### ~~diff~~
 Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings.<br />
-Usually it is to be interpreted as a colloquialism among UNIX geeks for the output of the `diff` command, either on the screen or in a "diff file", but may as well address the `diff` command or a "diff file" proper, depending on the context.
+Usually it is to be interpreted as a colloquialism among UNIX geeks for the output of the `diff` command, either on the screen or in a "diff file", but may as well address the `diff` command or a diff file proper, depending on the context.
 
 #### `diff`
 [in monospaced font]<br />
@@ -46,7 +46,7 @@ Denotes the `diff` command (UNIX utility).
 
 #### diff file
 The output of the `diff` command redirected to a file.  Basically synonym to "patch file", which is the more common term.<br />
-It can be directly utilised by the `patch` utility to alter one or multiple, arbitrary files.
+It can be utilised by the `patch` utility to alter one or multiple, arbitrary files.
 
 #### disable
 (a Patch)<br />
@@ -77,7 +77,7 @@ Addresses the process of downloading and installing a Patch, after which it is l
 ## O
 
 #### OpenRepos
-This is the correct spelling of the community platform for hosting package repositories at [openrepos.net/](https://openrepos.net/), according to [its logo](https://openrepos.net/).
+This is the correct spelling of the community platform for hosting package repositories at [openrepos.net](https://openrepos.net/), according to [its logo](https://openrepos.net/).
 
 
 ## P
@@ -112,7 +112,7 @@ Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from t
   * Full sentences which include a verb must end with a full stop ("**.**").<br />It must be omitted for phrases which are not real sentences.
   * The exclamation mark ("**!**") shall solely be used to conclude full sentences, which indicate that something went wrong (denoting failures, errors etc.).<br />Do not use it for simply emphasising a statement.
   * The ellipsis character ("**…**") denotes that a new window, page or view will be opened.<br />Do not use it or its improper substitution by three full stop characters ("**. . .**") for indicating "continuing" or "wait a while".
-
+<sub>Note that outside of the UI (user interface) these punctuation marks might be used much more freely, e.g., in technical documentation, comments in source code etc.</sub>
 
 ## R
 
