@@ -23,7 +23,7 @@ Also note that this is completely unrelated to "install", but related to "enable
 
 #### ~~apply~~
 (a Patch)<br />
-Superseded by "activate", because its antonym ("counter-term") "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic in a couple of other languages.<br />
+Superseded by "activate", because its antonym ("counter-term") "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic in a couple of other languages.  Furthermore it was overloaded by meaning (in Patchmanager's UI) both, "enable" and "activate"; respectively the state term "applied" addressed both, "enabled" and "active".<br />
 <sub>Note that outside of the UI (user interface) the term "to apply a patch file" (but not a "Patch"!) is a common technical phrase, which might be used in technical documentation, comments in source code etc.</sub>
 
 
@@ -33,7 +33,7 @@ Superseded by "activate", because its antonym ("counter-term") "~~unapply~~" and
 (a Patch)<br />
 The technical process of putting a Patch out of active use.<br />
 Its state term is simply "**in**active", not "deactivated" (even though one can argue that these two terms have a slightly different meaning).<br />
-Note that Patchmanager before v3.2.1 used the problematic term "~~unapply~~" and its state term "~~unapplied~~" for this.<br />
+Note that Patchmanager before v3.2.1 used the problematic term "~~unapply~~" and its state term "~~unapplied~~" for this, but also for "disable" / "disabled".<br />
 Also note that this is completely unrelated to "remove", but related to "disable", which denotes the user interaction of marking a Patch as disabled in order to tell Patchmanager not to activate it.
 
 #### ~~diff~~
@@ -169,7 +169,7 @@ A web page, which lists all available releases of SailfishOS at [coderus.openrep
 
 #### ~~unapply~~
 (a Patch)<br />
-Superseded by "deactivate", because "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic in a couple of other languages.
+Superseded by "deactivate", because "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic in a couple of other languages.  Furthermore it was overloaded by meaning (in Patchmanager's UI) both, "disable" and "deactivate"; respectively the state term "unapplied" addressed both, "disabled" and "inactive".
 
 #### ~~uninstall~~
 (a Patch)<br />
