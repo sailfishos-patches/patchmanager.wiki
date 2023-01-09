@@ -3,7 +3,7 @@ Additionally a main-light.png or main-light.svg file (with black image elements 
 
 The image file(s) must be placed into the target directory for the Patch, for example `/usr/share/patchmanager/patches/sailfishos-patch-my-dumb-patch`
 
-When viewing the list of Patches in Patchmanager's main view and changing the ambience, you should see either a light icon or a dark one.
+When viewing the list of Patches in Patchmanager's main view and changing the ambience, you should see either a light icon or a dark icon for Patches which contain both, a dark and a light icon.
 
 <br />
 
