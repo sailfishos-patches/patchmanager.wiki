@@ -180,7 +180,7 @@ Awkward IT-term, the proper term is "remove", which is also the term which super
 
 #### Web Catalog
 A web service, which hosts Patches and manages the upload of their contents (a patch file and associated data).<br />
-Runs at OpenRepos and is maintained by Andrey Kozhevnikov (Coderus) at https://coderus.openrepos.net/pm2/
+Runs at OpenRepos and is maintained by Coderus at https://coderus.openrepos.net/pm2/
 
 #### Web Catalog Patch
 Explicitly denotes a Patch from the Web Catalog in contrast to a Patch packaged as an RPM file.<br />
