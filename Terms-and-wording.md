@@ -1,4 +1,4 @@
-Please use the discussion thread ["Problematic source strings for translation"](https://github.com/sailfishos-patches/patchmanager/discussions/157) (i.e., discussion #157) for feedback and criticism with regard to source strings (in English) and this glossary.
+Please use the discussion thread ["Problematic source strings for translation"](https://github.com/sailfishos-patches/patchmanager/discussions/157) for feedback and criticism with regard to source strings (in English) and this glossary.
 
 <br />
 
