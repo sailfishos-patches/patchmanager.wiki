@@ -156,7 +156,7 @@ Addresses the SailfishOS:Chum community repository at [build.merproject.org/proj
 
 #### SailfishOS:Chum client application
 A full-featured GUI-client (plus a minimalistic helper RPM, which solely provides a local repository configuration) for utilising the SailfishOS:Chum community repository are available for easy installation at [chumrpm.netlify.app](https://chumrpm.netlify.app/).<br />
-These two packages are also available at [github.com/sailfishos-chum/sailfishos-chum-gui](https://github.com/sailfishos-chum/sailfishos-chum-gui), respectively [github.com/sailfishos-chum/sailfishos-chum](https://github.com/sailfishos-chum/sailfishos-chum).
+These two packages are also available at [github.com/sailfishos-chum/sailfishos-chum-gui](https://github.com/sailfishos-chum/sailfishos-chum-gui), respectively at [github.com/sailfishos-chum/sailfishos-chum](https://github.com/sailfishos-chum/sailfishos-chum).
 
 #### SailfishOS:Chum infrastructure
 For SailfishOS:Chum's documentation, guidance, rules and issue tracker, see [github.com/sailfishos-chum/main#sailfish-os-community-repositories-documentation-and-issues](https://github.com/sailfishos-chum/main#sailfish-os-community-repositories-documentation-and-issues).
