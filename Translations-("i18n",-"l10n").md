@@ -1,5 +1,7 @@
 Do mind the definitions on the [Terms and wording](https://github.com/sailfishos-patches/patchmanager/wiki/Terms-and-wording) wiki page.  These comprehensive definitions (in English) might also be helpful to properly determine the corresponding terms in other languages.
 
+Please use the discussion thread ["Problematic source strings for translation"](https://github.com/sailfishos-patches/patchmanager/discussions/157) for feedback and criticism with regard to source strings (in English) and the aforementioned glossary.
+
 # Translating Patches
 
 ### Creating multilingual Patches
