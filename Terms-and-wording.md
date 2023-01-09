@@ -90,7 +90,7 @@ Ambiguous term, to be avoided, because using it without explicitly specifying wh
 Denotes the `patch` command (UNIX utility).
 
 #### patch file
-A file in the "unified diff format", which can be applied per the `patch` command.<br />
+A file in "unified diff format", which can be applied per the `patch` command.<br />
 Usually created by the `diff` command using the option switch `-u`.  Basically synonym to "diff file".
 
 #### Patch
@@ -112,6 +112,7 @@ Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from t
   * Full sentences which include a verb must end with a full stop ("**.**").<br />It must be omitted for phrases which are not real sentences.
   * The exclamation mark ("**!**") shall solely be used to conclude full sentences, which indicate that something went wrong (denoting failures, errors etc.).<br />Do not use it for simply emphasising a statement.
   * The ellipsis character ("**…**") denotes that a new window, page or view will be opened.<br />Do not use it or its improper substitution by three full stop characters ("**. . .**") for indicating "continuing" or "wait a while".
+
 <sub>Note that outside of the UI (user interface) these punctuation marks might be used much more freely, e.g., in technical documentation, comments in source code etc.</sub>
 
 ## R
