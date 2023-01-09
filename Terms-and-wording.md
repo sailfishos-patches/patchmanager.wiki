@@ -18,12 +18,13 @@ Not spelled "64bit" or "64 bit".  This distinguishes it clearly from e.g., "64 b
 (a Patch)<br />
 To put a Patch into active use.<br />
 Its state term is simply "active", not "activated" (even though one can argue that these two terms have a slightly different meaning).<br />
-Note that older versions of Patchmanager used the term "~~apply~~" and its state term "~~applied~~" for this.<br />
+Note that Patchmanager before v3.2.1 used the term "~~apply~~" and its state term "~~applied~~" for this.<br />
 Also note that this is completely unrelated to "install", but related to "enable", which denotes the user interaction of marking a Patch as enabled in order to tell Patchmanager to activate it (this can be overridden by disabling the global setting "Activate enabled Patches when booting").
 
 #### ~~apply~~
 (a Patch)<br />
-Superseded by "activate", because its antonym ("counter-term") "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic in a couple of other languages.
+Superseded by "activate", because its antonym ("counter-term") "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic in a couple of other languages.<br />
+Note that outside of the UI (user interface) the term "to apply a patch file" (but not a "Patch"!) is a common technical phrase, which might be used in technical documentation, comments in source code etc.
 
 
 ## D
@@ -32,7 +33,7 @@ Superseded by "activate", because its antonym ("counter-term") "~~unapply~~" and
 (a Patch)<br />
 The technical process of putting a Patch out of active use.<br />
 Its state term is simply "**in**active", not "deactivated" (even though one can argue that these two terms have a slightly different meaning).<br />
-Note that older versions of Patchmanager used the problematic term "~~unapply~~" and its state term "~~unapplied~~" for this.<br />
+Note that Patchmanager before v3.2.1 used the problematic term "~~unapply~~" and its state term "~~unapplied~~" for this.<br />
 Also note that this is completely unrelated to "remove", but related to "disable", which denotes the user interaction of marking a Patch as disabled in order to tell Patchmanager not to activate it.
 
 #### ~~diff~~
@@ -66,7 +67,7 @@ See also "activate", which denotes the technical process of putting a Patch into
 #### inactive
 (Patch)<br />
 A Patch, which is installed, but not in use.  Either because is is not enabled by the user or the global setting "Activate enabled Patches when booting" is disabled (or both).<br />
-Note that older versions of Patchmanager used the problematic term "~~unapplied~~" for this.
+Note that Patchmanager before v3.2.1 used the problematic term "~~unapplied~~" for this.
 
 #### install
 (a Patch)<br />
@@ -76,7 +77,7 @@ Addresses the process of downloading and installing a Patch, after which it is l
 ## O
 
 #### OpenRepos
-This is the correct spelling of the community platform for hosting package repositories at [https://openrepos.net/](https://openrepos.net/), according to [its logo](https://openrepos.net/).
+This is the correct spelling of the community platform for hosting package repositories at [openrepos.net/](https://openrepos.net/), according to [its logo](https://openrepos.net/).
 
 
 ## P
@@ -107,7 +108,7 @@ Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from t
 "Patch RPM" is a synonym for "RPM Patch".
 
 #### *Punctuation marks* 
-[their usage and meaning]:
+[their usage and meaning in the UI (user interface)]:
   * Full sentences which include a verb must end with a full stop ("**.**").<br />It must be omitted for phrases which are not real sentences.
   * The exclamation mark ("**!**") shall solely be used to conclude full sentences, which indicate that something went wrong (denoting failures, errors etc.).<br />Do not use it for simply emphasising a statement.
   * The ellipsis character ("**…**") denotes that a new window, page or view will be opened.<br />Do not use it or its improper substitution by three full stop characters ("**. . .**") for indicating "continuing" or "wait a while".
@@ -150,17 +151,17 @@ For Patchmanager at GitHub and OpenRepos the original spelling without a space b
 Ambiguous term, may address the SailfishOS:Chum client app, the SailfishOS:Chum infrastructure (documentation, guidance, rules and issue tracker) or the SailfishOS:Chum community repository.
 
 #### SailfishOS:Chum community repository
-Addresses the SailfishOS:Chum community repository at [https://build.merproject.org/project/show/sailfishos:chum](https://build.merproject.org/project/show/sailfishos:chum), sometimes including its staging repository "SailfishOS:Chum testing repository" at [https://build.merproject.org/project/show/sailfishos:chum:testing](https://build.merproject.org/project/show/sailfishos:chum:testing).
+Addresses the SailfishOS:Chum community repository at [build.merproject.org/project/show/sailfishos:chum](https://build.merproject.org/project/show/sailfishos:chum), sometimes including its staging repository "SailfishOS:Chum testing repository" at [build.merproject.org/project/show/sailfishos:chum:testing](https://build.merproject.org/project/show/sailfishos:chum:testing).
 
-#### SailfishOS:Chum client app
-A full-featured GUI-client and a minimalistic helper RPM (which solely provides a local repository configuration) for utilising the SailfishOS:Chum repository are available for easy installation at [https://chumrpm.netlify.app/](https://chumrpm.netlify.app/).<br />
-These two packages are also available at https://github.com/sailfishos-chum/sailfishos-chum-gui respectively [https://github.com/sailfishos-chum/sailfishos-chum](https://github.com/sailfishos-chum/sailfishos-chum).
+#### SailfishOS:Chum client application
+A full-featured GUI-client (plus a minimalistic helper RPM, which solely provides a local repository configuration) for utilising the SailfishOS:Chum community repository are available for easy installation at [chumrpm.netlify.app](https://chumrpm.netlify.app/).<br />
+These two packages are also available at [github.com/sailfishos-chum/sailfishos-chum-gui](https://github.com/sailfishos-chum/sailfishos-chum-gui), respectively [github.com/sailfishos-chum/sailfishos-chum](https://github.com/sailfishos-chum/sailfishos-chum).
 
 #### SailfishOS:Chum infrastructure
-For SailfishOS:Chum's documentation, guidance, rules and issue tracker, see [https://github.com/sailfishos-chum/main#sailfish-os-community-repositories-documentation-and-issues](https://github.com/sailfishos-chum/main#sailfish-os-community-repositories-documentation-and-issues).
+For SailfishOS:Chum's documentation, guidance, rules and issue tracker, see [github.com/sailfishos-chum/main#sailfish-os-community-repositories-documentation-and-issues](https://github.com/sailfishos-chum/main#sailfish-os-community-repositories-documentation-and-issues).
 
 #### Sailversion
-A web page, which lists all available releases of SailfishOS at [https://coderus.openrepos.net/whitesoft/sailversion](https://coderus.openrepos.net/whitesoft/sailversion).
+A web page, which lists all available releases of SailfishOS at [coderus.openrepos.net/whitesoft/sailversion](https://coderus.openrepos.net/whitesoft/sailversion).
 
 
 ## U
@@ -178,7 +179,7 @@ Awkward IT-term, the proper term is "remove", which is also the term which super
 
 #### Web Catalog
 A web service, which hosts Patches and manages the upload of their contents (a patch file and associated data).<br />
-Runs at Openrepos and is maintained by Andrey Kozhevnikov (CODeRUS) at https://coderus.openrepos.net/pm2/
+Runs at OpenRepos and is maintained by Andrey Kozhevnikov (Coderus) at https://coderus.openrepos.net/pm2/
 
 #### Web Catalog Patch
 Explicitly denotes a Patch from the Web Catalog in contrast to a Patch packaged as an RPM file.<br />
