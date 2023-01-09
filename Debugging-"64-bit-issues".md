@@ -1,7 +1,7 @@
-## Issues with Patches on SailfishOS in a 64 bit variant (Xperia 10 II)
+## Issues with Patches on SailfishOS in a 64-bit variant (Xperia 10 II, 10 III)
 
-Currently the majority of patches out these are developed and tested on/for 32bit systems.
-Some of them have a problem on 64bit systems where they do not apply due to library paths being different.
+Currently the majority of patches out these are developed and tested on / for 32-bit systems.
+Some of them have a problem on 64-bit systems where they do not apply due to library paths being different.
 
 **This is a known problem, a solution on the patchmanager side is in the works. No timeschedule though wrt a release at the moment**
 
