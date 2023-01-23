@@ -5,7 +5,7 @@ To collect the log of all of all interactive components of Patchmanager:
 `devel-su journalctl -al _COMM=jolla-settings + _EXE=/usr/sbin/patchmanager + _EXE=/usr/bin/patchmanager-dialog > patchmanager.log`
 
 Source: [https://openrepos.net/content/coderus/patchmanager-30](https://openrepos.net/content/olf/patchmanager-233-30-legacy)<br />
-&nbsp;&nbsp;&nbsp;&nbsp; (Original source at [`web.archive.org`](https://web.archive.org/web/20220120051059/https://openrepos.net/content/coderus/patchmanager-30))
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (Original source at [`web.archive.org`](https://web.archive.org/web/20220120051059/https://openrepos.net/content/coderus/patchmanager-30))
 
 Note that release versions of Patchmanager suppress debugging output of the daemon. In order to turn on those messages you need to edit `/var/lib/environment/patchmanager/10-dbus.conf` and comment out or edit the `QT_LOGGING_RULES` variable. Restart the service so these changes are read by the daemon.
 
