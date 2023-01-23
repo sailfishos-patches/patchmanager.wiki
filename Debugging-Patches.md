@@ -1,6 +1,6 @@
 ## Manually applying Patches
 
-Understand that neither the `patch` utility or any of the Patches are distributed by the Patchmanager app.  Patchmanager merely *manages* the installation (from the Web Catalog, RPM-Patches are installed per package management infrastructure of SailfishOS), settiung (enabled / disabled) and activates Patches by using the `patch` command to *apply* the patch file a Patch contains.<br />
+Understand that neither the `patch` utility or any of the Patches are distributed by the Patchmanager app.  Patchmanager merely *manages* the installation (from the Web Catalog, RPM-Patches are installed per package management infrastructure of SailfishOS), settings (e.g., enabled / disabled) and activation of Patches by using the `patch` command to *apply* the patch file a Patch contains.<br />
 (This is so explicitly mentioned because people keep asking how to use the “patch tool” as if it was a component of Patchmanager.  It is not!  `patch` is a standard UNIX tool completely unrelated to Patchmanager.  There are [literally 36 years](https://groups.google.com/g/mod.sources/c/xSQM63e39YY) worth of examples out there on the web on how `patch` works, use your favourite search engine to learn more.)
 
 ### Obtaining a patch file from a Patch
@@ -24,13 +24,13 @@ If errors are reported, the issue is likely caused by the `unified_diff.patch` f
 
 If this initial test seems to work, you can **apply** the patch file manually (i.e., same command without `--dry-run` ):
 ```
-devel-su patch -p1 -d / -i /usr/share/patchmanager/patches/(whatever_patch_directory)/unified_diff.patch
+devel-su patch -p1 -d / -i /usr/share/patchmanager/patches/<patch-name>/unified_diff.patch
 ```
 **NOTE** this will actually change system files *on disk*.  If you activate a Patch by enabling it in Patchmanager, it does *not change the patched files on disk*.  This means if you apply patch files this way, you have to take care to undo the change, especially when you intend to enable this Patch in Patchmanager later.
 
 To **remove** / "unapply" an applied patch file, use (same as applying but with `-R` ):
 ```
-devel-su patch -p1 -R -d / -i /usr/share/patchmanager/patches/(whatever_patch_directory)/unified_diff.patch
+devel-su patch -p1 -R -d / -i /usr/share/patchmanager/patches/<patch-name>/unified_diff.patch
 ```
 Again, this can only "unapply" patch files you have applied manually using the method above, NOT deactivate Patches activated by Patchmanager (because Patchmanager does not change the patched files on disk).
 
