@@ -32,11 +32,11 @@ To **remove** / "unapply" an applied patch file, use (same as applying but with 
 ```
 devel-su patch -p1 -R -d / -i /usr/share/patchmanager/patches/<patch-name>/unified_diff.patch
 ```
-Again, this can only "unapply" patch files you have applied manually using the method above, NOT deactivate Patches activated by Patchmanager (because Patchmanager does not change the patched files on disk).
+Again, this can only "unapply" patch files you have applied manually using the method above, NOT try to deactivate Patches activated by Patchmanager this way (because Patchmanager does not alter the original files, only copies of them).
 
 #### Summary
 By testing this way you are:
-* changing system files on disk, and are responsible on undoing the change them or restoring the original file
+* changing system files on disk, and are responsible on undoing the change them or restoring the original file.
 * can easily make some apps or the whole home screen, even the whole system not work [???Need to be rectified???]
 * get to keep any broken pieces [???Need to be rectified???]
 * and naturally, using the `patch` utility instead of Patchmananger does not magically make a patch file work: If a Patch does not apply, it fails for a reason and no amount of “devel-su copy paste random things from the internet” will make it work.
