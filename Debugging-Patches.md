@@ -51,7 +51,7 @@ filename
 filename.orig
 filename.rej
 ```
-`filename` contains the changed file *up to the point where the patch failed* (so it contains what was successfully changed).  ` filename.orig` is the unmodified, original file.  `filename.rej` contains the part of the patch file which failed to apply.  If you can read the `diff` format, you can try to apply those changes manually using an editor.
+`filename` contains the changed file *up to the point where the patch failed* (so it contains what was successfully changed).  `filename.orig` is the unmodified, original file.  `filename.rej` contains the part of the patch file which failed to apply.  If you can read the `diff` format, you can try to apply those changes manually using an editor.
 
 <br />
 
