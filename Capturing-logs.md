@@ -18,7 +18,7 @@ Source: https://web.archive.org/web/20200922053002/https://openrepos.net/comment
 
 <br />
 
-To search the systemd journal for Patchmanager-related events:
+A simple search in the systemd journal for Patchmanager-related events (see first example above for a much more elaborate version):
 
 `journalctl -al -n 1000 /usr/sbin/patchmanager`
 
