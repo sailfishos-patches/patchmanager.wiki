@@ -18,4 +18,8 @@ Source: https://web.archive.org/web/20200922053002/https://openrepos.net/comment
 
 <br />
 
-Superseded by first example on this page: https://web.archive.org/web/20200922041227/https://openrepos.net/comment/25667
+To search the systemd journal for Patchmanager-related events:
+
+`journalctl -al -n 1000 /usr/sbin/patchmanager`
+
+Source: https://web.archive.org/web/20200922041227/https://openrepos.net/comment/25667
