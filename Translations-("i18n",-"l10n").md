@@ -43,10 +43,10 @@ https://linux.die.net/man/1/lrelease
 
 ## Transifex
 
-https://www.transifex.com/
+https://app.transifex.com/
 
-https://www.transifex.com/coderus/patchmanager3/
+https://app.transifex.com/coderus/patchmanager3/
 
-https://www.transifex.com/coderus/patchmanager3/languages/
+https://app.transifex.com/coderus/patchmanager3/languages/
 
-https://www.transifex.com/coderus/patchmanager3/content/
+https://app.transifex.com/coderus/patchmanager3/content/
