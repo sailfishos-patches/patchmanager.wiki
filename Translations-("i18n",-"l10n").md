@@ -20,7 +20,7 @@ Add property `pmTranslationLoaded` to the root object of your Patch:
 
 `pmTranslationLoaded ? qsTr("Normal text if all is okay") : "Please update patchmanager!"`
 
-Original sources
+#### Original sources
 * [openrepos.net/content/coderus/patchmanager-30 (Internet Archive snapshot 2021-01-12)](https://web.archive.org/web/20220120051059/https://openrepos.net/content/coderus/patchmanager-30) now at [openrepos.net/content/patchmanager/patchmanager-legacy](https://openrepos.net/content/patchmanager/patchmanager-legacy)
 * [coderus.openrepos.net/pm2/usage](https://coderus.openrepos.net/pm2/usage/)
 
