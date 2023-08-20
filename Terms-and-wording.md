@@ -166,7 +166,7 @@ A full-featured GUI-client for utilising the SailfishOS:Chum community repositor
 
 #### SailfishOS:Chum repository configuration RPM file
 Colloquially called "SailfishOS:Chum repo config RPM".<br />
-It is the counterpart to the SailfishOS:Chum GUI application for those who want to utilise the SailfishOS:Chum community repository solely at the command line.  It is available [at OpenRepos](https://openrepos.net/content/olf/sailfishoschum-repo-config-rpm), at [chumrpm.netlify.app] etc.
+It is the counterpart to the SailfishOS:Chum GUI application for those who want to utilise the SailfishOS:Chum community repository solely at the command line.  It is available [at OpenRepos](https://openrepos.net/content/olf/sailfishoschum-repo-config-rpm), at [chumrpm.netlify.app](https://chumrpm.netlify.app/) etc.
 
 #### Sailversion
 A web page, which lists all available releases of SailfishOS at [coderus.openrepos.net/whitesoft/sailversion](https://coderus.openrepos.net/whitesoft/sailversion).
