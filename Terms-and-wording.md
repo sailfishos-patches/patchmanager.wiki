@@ -164,8 +164,9 @@ For SailfishOS:Chum's documentation, guidance, rules and issue tracker, see [git
 #### SailfishOS:Chum GUI application
 A full-featured GUI-client for utilising the SailfishOS:Chum community repository is available for easy installation via the [SailfishOS:Chum GUI Installer at OpenRepos](https://openrepos.net/content/olf/sailfishoschum-gui-installer).  The SailfishOS:Chum GUI application is also available for manual installation at [chumrpm.netlify.app](https://chumrpm.netlify.app/).
 
-#### SailfishOS:Chum repository configuration RPM file (SailfishOS:Chum repo config RPM)
-It is the counterpart to the SailfishOS:Chum GUI application for those who want to use the SailfishOS:Chum community repository solely at the command line.  It is available [at OpenRepos](https://openrepos.net/content/olf/sailfishoschum-repo-config-rpm), at [chumrpm.netlify.app] etc.
+#### SailfishOS:Chum repository configuration RPM file
+Colloquially called "SailfishOS:Chum repo config RPM".<br />
+It is the counterpart to the SailfishOS:Chum GUI application for those who want to utilise the SailfishOS:Chum community repository solely at the command line.  It is available [at OpenRepos](https://openrepos.net/content/olf/sailfishoschum-repo-config-rpm), at [chumrpm.netlify.app] etc.
 
 #### Sailversion
 A web page, which lists all available releases of SailfishOS at [coderus.openrepos.net/whitesoft/sailversion](https://coderus.openrepos.net/whitesoft/sailversion).
