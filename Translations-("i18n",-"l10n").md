@@ -22,7 +22,7 @@ Add property `pmTranslationLoaded` to the root object of your Patch:
 
 Original sources
 * [openrepos.net/content/coderus/patchmanager-30 (Internet Archive snapshot 2021-01-12)](https://web.archive.org/web/20220120051059/https://openrepos.net/content/coderus/patchmanager-30) now at [openrepos.net/content/patchmanager/patchmanager-legacy](https://openrepos.net/content/patchmanager/patchmanager-legacy)
-* https://coderus.openrepos.net/pm2/usage/
+* [coderus.openrepos.net/pm2/usage](https://coderus.openrepos.net/pm2/usage/)
 
 
 # Translating Patchmanager
