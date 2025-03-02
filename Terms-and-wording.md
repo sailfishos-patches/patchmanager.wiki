@@ -5,15 +5,15 @@ Please use the discussion thread ["Problematic source strings for translations"]
 ## 0 - 9
 
 #### 32-bit
-(CPU architecture or software binary, i.e., executable)<br />
-Not spelled "32bit" or "32 bit".  This distinguishes it clearly from e.g., "32 bits" (i.e., 4 bytes).
+(CPU architecture or software binary, i.e. executable)<br />
+Not spelled "32bit" or "32 bit".  This distinguishes it clearly from e.g. "32 bits" (i.e. 4 bytes).
 
 #### 32- / 64-bit
 Not spelled "32/64bit" or "32 / 64 bit", but may alternatively be spelled "32-/64-bit".
 
 #### 64-bit
-(CPU architecture or software binary, i.e., executable)<br />
-Not spelled "64bit" or "64 bit".  This distinguishes it clearly from e.g., "64 bits" (i.e., 8 bytes).
+(CPU architecture or software binary, i.e. executable)<br />
+Not spelled "64bit" or "64 bit".  This distinguishes it clearly from e.g. "64 bits" (i.e. 8 bytes).
 
 
 ## A
@@ -113,17 +113,17 @@ Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from t
 
 #### *Punctuation marks* 
 [their usage and meaning in the UI (user interface)]:
-  * Full sentences which include a verb shall end with a full stop ("**.**"), except for pulley menu entries.<br />It must be omitted for phrases which are not real sentences, e.g., lacking a verb or object.
+  * Full sentences which include a verb shall end with a full stop ("**.**"), except for pulley menu entries.<br />It must be omitted for phrases which are not real sentences, e.g. lacking a verb or object.
   * The exclamation mark ("**!**") shall solely be used to conclude full sentences, which indicate that something went wrong (denoting failures, errors etc.).<br />Do not use it for simply emphasising a statement.
   * The ellipsis character ("**…**") denotes that a new window, page or view will be opened.<br />Do not use it or its improper substitution by three full stop characters ("**. . .**") for indicating "continuing" or "wait a while".
 
-<sup>Note that outside of the UI (user interface) these punctuation marks might be used more freely, e.g., in technical documentation, comments in source code etc.</sup>
+<sup>Note that outside of the UI (user interface) these punctuation marks might be used more freely, e.g. in technical documentation, comments in source code etc.</sup>
 
 ## R
 
 #### remove
 (a Patch)<br />
-Deleting a Patch (i.e., all its locally deployed components) from a device. 
+Deleting a Patch (i.e. all its locally deployed components) from a device. 
 
 #### `rpm`
 [in monospaced font]<br />
@@ -150,7 +150,7 @@ Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from t
 
 #### SailfishOS
 A Linux distribution aimed at mobile devices, created and maintained by Jolla.<br />
-For Patchmanager at GitHub and OpenRepos the original spelling without a space before the "OS" is used, although since 2015 Jolla spells it "Sailfish OS", which requires a *non-breaking space* between the "Sailfish" and "OS".  This modern spelling is problematic, because a non-breaking space cannot be entered in all markup-languages (but works, e.g., in this wiki in HTML syntax) and is tedious to enter in a word processor or HTML (as "Sailfish\&nbsp;OS"), but without it a line break or even a page break may occur between the "Sailfish" and the "OS".
+For Patchmanager at GitHub and OpenRepos the original spelling without a space before the "OS" is used, although since 2015 Jolla spells it "Sailfish OS", which requires a *non-breaking space* between the "Sailfish" and "OS".  This modern spelling is problematic, because a non-breaking space cannot be entered in all markup-languages (but works, e.g. in this wiki in HTML syntax) and is tedious to enter in a word processor or HTML (as "Sailfish\&nbsp;OS"), but without it a line break or even a page break may occur between the "Sailfish" and the "OS".
 
 #### ~~SailfishOS:Chum~~
 Ambiguous term, may address the SailfishOS:Chum client app, the SailfishOS:Chum infrastructure (documentation, guidance, rules and issue tracker) or the SailfishOS:Chum community repository.
