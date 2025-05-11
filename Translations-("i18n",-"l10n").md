@@ -40,7 +40,7 @@ https://linux.die.net/man/1/lupdate
 
 The specific command for updating Patchmanager's translation source TS file from the source strings proper is ([all translatable source strings are beneath the `src` directory](https://github.com/search?q=repo%3Asailfishos-patches%2Fpatchmanager%20qsTranslate%28&type=code)):
 `lupdate src -ts translations/settings-patchmanager.ts`<br />
-<sub>Note that on e.g. OpenSUSE, installing Qt Linguist does not add `/usr/lib64/qt5/bin` to the search path, hence one has to use:
+<sub>Note that on e.g. OpenSUSE, installing Qt5 Linguist does not add `/usr/lib64/qt5/bin` to the search path, hence one has to use:
 `/usr/lib64/qt5/bin/lupdate [-no-obsolete] src -ts translations/settings-patchmanager.ts`</sub>
 
 #### lrelease
