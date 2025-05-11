@@ -27,7 +27,8 @@ Add property `pmTranslationLoaded` to the root object of your Patch:
 
 # Translating Patchmanager
 
-Do read and optionally follow the links of [the resolution of issue #27](https://github.com/sailfishos-patches/patchmanager/issues/27#issuecomment-1004491282). 
+Do read and optionally follow the links of [the resolution of issue #27](https://github.com/sailfishos-patches/patchmanager/issues/27#issuecomment-1004491282).
+<sub>A suggestion [in a new issue](https://github.com/sailfishos-patches/patchmanager/issues) for a paragraph which integrates this information here will be highly appreciated.</sub>
 
 ## Qt utilities
 
@@ -36,6 +37,11 @@ https://doc.qt.io/qt-5/linguist-manager.html
 
 #### lupdate
 https://linux.die.net/man/1/lupdate
+
+The specific command for updating Patchmanager's translation source TS file from the source strings proper is ([all translatable source strings are beneath the `src` directory](https://github.com/search?q=repo%3Asailfishos-patches%2Fpatchmanager%20qsTranslate%28&type=code)):
+`lupdate src -ts translations/settings-patchmanager.ts`<br />
+<sub>Note that on e.g. OpenSUSE, installing Qt Linguist does not add `/usr/lib64/qt5/bin` to the search path, hence one has to use:
+`/usr/lib64/qt5/bin/lupdate [-no-obsolete] src -ts translations/settings-patchmanager.ts`</sub>
 
 #### lrelease
 https://linux.die.net/man/1/lrelease
