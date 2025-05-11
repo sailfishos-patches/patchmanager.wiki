@@ -27,7 +27,7 @@ Add property `pmTranslationLoaded` to the root object of your Patch:
 
 # Translating Patchmanager
 
-Do read and optionally follow the links of [the resolution of issue #27](https://github.com/sailfishos-patches/patchmanager/issues/27#issuecomment-1004491282).
+Do read and optionally follow the links of [the resolution of issue #27](https://github.com/sailfishos-patches/patchmanager/issues/27#issuecomment-1004491282).<br />
 <sub>A suggestion [in a new issue](https://github.com/sailfishos-patches/patchmanager/issues) for a paragraph which integrates this information here will be highly appreciated.</sub>
 
 ## Qt utilities
