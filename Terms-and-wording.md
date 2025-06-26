@@ -33,6 +33,10 @@ Superseded by "activate", because its antonym ("counter-term") "~~unapply~~" and
 
 ## D
 
+#### daemon
+A non-interactive background process on a UNIX machine.<br />
+Mind that Patchmanager Daemon is written with a capital "**D**", because it is the name of this software, not just simply Patchmanager's daemon.
+
 #### deactivate
 (a Patch)<br />
 The technical process of putting a Patch out of active use.<br />
@@ -103,13 +107,17 @@ A patch bundle for Patchmanager, either from the Web Catalog or as an RPM.<br />
 It is *always* spelled with a capital "P", because it is a name, specifically conforming to this definition.<br />
 It always contains a single patch file and might contain additional files (metadata, icon etc.).
 
-#### Patchmanager
-The app for SailfishOS these pages are for and about.<br />
-It is always spelled with a capital "P", because it is a name.
-
 #### Patch RPM
 Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from the Web Catalog.<br />
 "Patch RPM" is a synonym for "RPM Patch".
+
+#### Patchmanager
+The app for SailfishOS these pages are for and about.<br />
+It is always spelled with a capital "**P**", because it is a name.
+
+#### Patchmanager Daemon
+Patchmanager's non-interactive background process.<br />
+It is spelled with a capital "**D**", because it is a name.
 
 #### *Punctuation marks* 
 [their usage and meaning in the UI (user interface)]:
