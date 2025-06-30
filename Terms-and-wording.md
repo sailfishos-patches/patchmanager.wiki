@@ -139,15 +139,16 @@ It is spelled with a capital "**D**", because it is a name.
 Deleting a Patch (i.e. all its locally deployed components) from a device. 
 
 #### `rpm`
-(in mono-spaced font)<br />
-Usually addresses the `rpm` command, but is sometimes ambiguously used to address the whole RPM utility.
+[command] (with `rpm` in mono-spaced font)<br />
+Usually addresses the `rpm` command, but "rpm" is sometimes ambiguously used to address the whole RPM utility or an RPM file.
 
 #### RPM
-Should only be used for addressing the RPM (RedHat Package Manager) utility, which is comprised of multiple executable files, among them the `rpm` command.<br />
+[utility]<br />
+Should only be used for addressing the RPM (RedHat Package Manager) utility, which is comprised of multiple executable files, among them the [`rpm` command](#rpm).<br />
 But in practice "RPM" is very often used to denote an RPM file, aka RPM package.
 
 #### RPM file
-An installable file bundle for the RPM (RedHat Package Manager) utility.<br />
+An installable file bundle for the RPM utility.<br />
 Usually used for distributing executable files, but may bundle any kind of files.<br />
 In the context of Patchmanager mostly used as a way to bundle a [patch file](#patch-file) with its associated files and to distribute the resulting "RPM Patch", as an alternative to the distribution via the Web Catalog.
 
@@ -166,23 +167,23 @@ A Linux distribution aimed at mobile devices, created and maintained by Jolla.<b
 For Patchmanager at GitHub and OpenRepos the original spelling without a space before the "OS" is used, although since 2015 Jolla spells it "Sailfish OS", which requires a *non-breaking space* between the "Sailfish" and "OS".  This modern spelling is problematic, because a non-breaking space cannot be entered in all markup-languages (but works, e.g. in this wiki in HTML syntax) and is tedious to enter in a word processor or HTML (as "Sailfish\&nbsp;OS"), but without it a line break or even a page break may occur between the "Sailfish" and the "OS".
 
 #### ~~SailfishOS:Chum~~
-Ambiguous term, may address the SailfishOS:Chum client app, the SailfishOS:Chum infrastructure (documentation, guidance, rules and issue tracker) or the SailfishOS:Chum community repository.
+Ambiguous term, may address the SailfishOS:Chum client app, the SailfishOS:Chum infrastructure (i.e. the GitHub repository with documentation, guidance, rules and issue tracker) or the SailfishOS:Chum community repository.
 
 #### SailfishOS:Chum community repository
-Addresses the SailfishOS:Chum community repository at [build.merproject.org/project/show/sailfishos:chum](https://build.merproject.org/project/show/sailfishos:chum), sometimes including its staging repository "SailfishOS:Chum testing repository" at [build.merproject.org/project/show/sailfishos:chum:testing](https://build.merproject.org/project/show/sailfishos:chum:testing).
+Addresses the SailfishOS:Chum community repository at **[`build.merproject.org/project/show/sailfishos:chum`](https://build.merproject.org/project/show/sailfishos:chum)**, sometimes including its staging repository "SailfishOS:Chum testing repository" at **[`build.merproject.org/project/show/sailfishos:chum:testing`](https://build.merproject.org/project/show/sailfishos:chum:testing)**.
 
 #### SailfishOS:Chum infrastructure
-For SailfishOS:Chum's documentation, guidance, rules and issue tracker, see [github.com/sailfishos-chum/main#sailfish-os-community-repositories-documentation-and-issues](https://github.com/sailfishos-chum/main#sailfish-os-community-repositories-documentation-and-issues).
+I.e. the GitHub repository for SailfishOS:Chum's documentation, guidance, rules and issue tracker, see **[`github.com/sailfishos-chum/main#sailfish-os-community-repositories-documentation-and-issues`](https://github.com/sailfishos-chum/main#sailfish-os-community-repositories-documentation-and-issues)**.
 
 #### SailfishOS:Chum GUI application
 A full-featured GUI-client for utilising the SailfishOS:Chum community repository is available for easy installation via the [SailfishOS:Chum GUI Installer at OpenRepos](https://openrepos.net/content/olf/sailfishoschum-gui-installer).  The SailfishOS:Chum GUI application is also available for manual installation at [chumrpm.netlify.app](https://chumrpm.netlify.app/).
 
 #### SailfishOS:Chum repository configuration RPM file
 Colloquially called "SailfishOS:Chum repo config RPM".<br />
-It is the counterpart to the SailfishOS:Chum GUI application for those who want to utilise the SailfishOS:Chum community repository solely at the command line.  It is available [at OpenRepos](https://openrepos.net/content/olf/sailfishoschum-repo-config-rpm), at [chumrpm.netlify.app](https://chumrpm.netlify.app/) etc.
+It is the counterpart to the SailfishOS:Chum GUI application for those who want to utilise the SailfishOS:Chum community repository solely at the command line.  It is available [at OpenRepos](https://openrepos.net/content/olf/sailfishoschum-repo-config-rpm), at **[`chumrpm.netlify.app`](https://chumrpm.netlify.app/)** etc.
 
 #### Sailversion
-A web page, which lists all available releases of SailfishOS at [coderus.openrepos.net/whitesoft/sailversion](https://coderus.openrepos.net/whitesoft/sailversion).
+A web page, which lists all available releases of SailfishOS at **[`coderus.openrepos.net/whitesoft/sailversion`](https://coderus.openrepos.net/whitesoft/sailversion)**.
 
 
 ## U
