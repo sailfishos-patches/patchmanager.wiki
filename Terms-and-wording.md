@@ -170,27 +170,27 @@ For Patchmanager at GitHub and OpenRepos the original spelling without a space b
 Ambiguous term, may address the SailfishOS:Chum client app, the SailfishOS:Chum infrastructure (i.e. the GitHub repository with documentation, guidance, rules and issue tracker) or the SailfishOS:Chum community repository.
 
 #### SailfishOS:Chum community repository
-Addresses the SailfishOS:Chum community repository at **[`build.merproject.org/project/show/sailfishos:chum`](https://build.merproject.org/project/show/sailfishos:chum)**, sometimes including its staging repository "SailfishOS:Chum testing repository" at **[`build.merproject.org/project/show/sailfishos:chum:testing`](https://build.merproject.org/project/show/sailfishos:chum:testing)**.
+Addresses the SailfishOS:Chum community repository at [**`build.merproject.org/project/show/sailfishos:chum`**](https://build.merproject.org/project/show/sailfishos:chum), sometimes including its staging repository "SailfishOS:Chum testing repository" at [**`build.merproject.org/project/show/sailfishos:chum:testing`**](https://build.merproject.org/project/show/sailfishos:chum:testing).
 
 #### SailfishOS:Chum infrastructure
 I.e. the GitHub repository for SailfishOS:Chum's documentation, guidance, rules and issue tracker, see **[`github.com/sailfishos-chum/main#sailfish-os-community-repositories-documentation-and-issues`](https://github.com/sailfishos-chum/main#sailfish-os-community-repositories-documentation-and-issues)**.
 
 #### SailfishOS:Chum GUI application
-A full-featured GUI-client for utilising the SailfishOS:Chum community repository is available for easy installation via the [SailfishOS:Chum GUI Installer at OpenRepos](https://openrepos.net/content/olf/sailfishoschum-gui-installer).  The SailfishOS:Chum GUI application is also available for manual installation at [chumrpm.netlify.app](https://chumrpm.netlify.app/).
+A full-featured GUI-client for utilising the SailfishOS:Chum community repository is available for easy installation via the [SailfishOS:Chum GUI Installer at OpenRepos](https://openrepos.net/content/olf/sailfishoschum-gui-installer).  The SailfishOS:Chum GUI application is also available for manual installation at [**`chumrpm.netlify.app`**](https://chumrpm.netlify.app/).
 
 #### SailfishOS:Chum repository configuration RPM file
 Colloquially called "SailfishOS:Chum repo config RPM".<br />
-It is the counterpart to the SailfishOS:Chum GUI application for those who want to utilise the SailfishOS:Chum community repository solely at the command line.  It is available [at OpenRepos](https://openrepos.net/content/olf/sailfishoschum-repo-config-rpm), at **[`chumrpm.netlify.app`](https://chumrpm.netlify.app/)** etc.
+It is the counterpart to the SailfishOS:Chum GUI application for those who want to utilise the SailfishOS:Chum community repository solely at the command line.  It is available [at OpenRepos](https://openrepos.net/content/olf/sailfishoschum-repo-config-rpm), at [**`chumrpm.netlify.app`**](https://chumrpm.netlify.app/) etc.
 
 #### Sailversion
-A web page, which lists all available releases of SailfishOS at **[`coderus.openrepos.net/whitesoft/sailversion`](https://coderus.openrepos.net/whitesoft/sailversion)**.
+A web page, which lists all available releases of SailfishOS at [**`coderus.openrepos.net/whitesoft/sailversion`**](https://coderus.openrepos.net/whitesoft/sailversion).
 
 
 ## U
 
 #### ~~unapply~~
 [a Patch]<br />
-Superseded by "deactivate", because "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic in a couple of other languages.  Furthermore it was overloaded by meaning (in Patchmanager's UI) both, "[disable](disable)" and "deactivate"; respectively the state term "unapplied" addressed both, "[disable](disable)" and "inactive".
+Superseded by "deactivate", because "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic in a couple of other languages.  Furthermore it was overloaded by meaning (in Patchmanager's UI, addressing both, "[disable](disable)" and "deactivate"; respectively the state term "unapplied" once addressed both, "[disable](disable)" and "inactive".
 
 #### ~~uninstall~~
 [a Patch]<br />
@@ -201,7 +201,7 @@ Awkward IT-term, the proper term is "remove", which is also the term which super
 
 #### Web Catalog
 A web service, which hosts Patches and manages the upload of their contents (a [patch file](#patch-file) and associated data).<br />
-Runs at OpenRepos and is maintained by Coderus at https://coderus.openrepos.net/pm2/
+Runs at OpenRepos and is maintained by Coderus at [**`coderus.openrepos.net/pm2/`**](https://coderus.openrepos.net/pm2/).
 
 #### Web Catalog Patch
 Explicitly denotes a Patch from the Web Catalog in contrast to a Patch packaged as an RPM file.<br />
