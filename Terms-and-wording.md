@@ -5,28 +5,28 @@ Please use the discussion thread ["Problematic source strings for translations"]
 ## 0 - 9
 
 #### 32-bit
-(CPU architecture or software binary, i.e. executable)<br />
+[CPU architecture or software binary, i.e. executable]<br />
 Not spelled "32bit" or "32 bit".  This distinguishes it clearly from e.g. "32 bits" (i.e. 4 bytes).
 
 #### 32- / 64-bit
 Not spelled "32/64bit" or "32 / 64 bit", but may alternatively be spelled "32-/64-bit".
 
 #### 64-bit
-(CPU architecture or software binary, i.e. executable)<br />
+[CPU architecture or software binary, i.e. executable]<br />
 Not spelled "64bit" or "64 bit".  This distinguishes it clearly from e.g. "64 bits" (i.e. 8 bytes).
 
 
 ## A
 
 #### activate
-(a Patch)<br />
+[a Patch]<br />
 To put a Patch into active use.<br />
 Its state term is simply "active", not "activated" (even though one can argue that these two terms have a slightly different meaning).<br />
 Note that Patchmanager before v3.2.1 used the term "~~apply~~" and its state term "~~applied~~" for this, but also for "enable" / "enabled".<br />
 Also note that this is completely unrelated to "install", but related to "enable", which denotes the user interaction of marking a Patch as enabled in order to tell Patchmanager to activate it (this can be overridden by disabling the global setting "Activate enabled Patches when booting").
 
 #### ~~apply~~
-(a Patch)<br />
+[a Patch]<br />
 Superseded by "activate", because its antonym ("counter-term") "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic in a couple of other languages.  Furthermore it was overloaded by meaning (in Patchmanager's UI) both, "enable" and "activate"; respectively the state term "applied" addressed both, "enabled" and "active".<br />
 <sub>Note that outside of the UI (user interface) the term "to apply a [patch file](#patch-file)" (but not a "Patch"!) is a common technical phrase, which might be used in technical documentation, comments in source code etc.</sub>
 
@@ -38,7 +38,7 @@ A non-interactive background process on a UNIX machine.<br />
 Mind that Patchmanager Daemon is written with a capital "**D**", because it is the name of this software, not just simply Patchmanager's daemon.
 
 #### deactivate
-(a Patch)<br />
+[a Patch]<br />
 The technical process of putting a Patch out of active use.<br />
 Its state term is simply "**in**active", not "deactivated" (even though one can argue that these two terms have a slightly different meaning).<br />
 Note that Patchmanager before v3.2.1 used the problematic term "~~unapply~~" and its state term "~~unapplied~~" for this, but also for "disable" / "disabled".<br />
@@ -49,7 +49,7 @@ Ambiguous term, to be avoided, because using it without explicitly specifying wh
 Usually it is to be interpreted as a colloquialism among UNIX geeks for the output of the `diff` command, either on the screen or in a "diff file", but may as well address the [`diff` command](#diff-1) or a [diff file](#diff-file) proper, depending on the context.
 
 #### `diff`
-(command) [with `diff` in monospaced font]<br />
+[command] (with `diff` in monospaced font)<br />
 Denotes the `diff` command (UNIX utility).
 
 #### diff file
@@ -57,7 +57,7 @@ The output of the [`diff` command](#diff-1) redirected to a file.  Basically syn
 It can be utilised by the [`patch` command](#patch-1) to alter one or multiple, arbitrary files.
 
 #### disable
-(a Patch)<br />
+[a Patch]<br />
 Marking a [Patch](#patch-2) to be inactive.<br />
 See also "[deactivate](deactivate)", which denotes the technical process of putting a Patch out of use, while "[disable](disable)" denotes the user interaction of marking a Patch to be inactive.
 
@@ -65,7 +65,7 @@ See also "[deactivate](deactivate)", which denotes the technical process of putt
 ## E
 
 #### enable
-(a Patch)<br />
+[a Patch]<br />
 Marking a [Patch](#patch-2) to be activated.<br />
 See also "[activate](activate)", which denotes the technical process of putting a Patch into use, while "[enable](enable)" denotes the user interaction of marking a Patch to be activated.
 
@@ -73,12 +73,12 @@ See also "[activate](activate)", which denotes the technical process of putting 
 ## I
 
 #### inactive
-(Patch)<br />
+[Patch]<br />
 A [Patch](#patch-2), which is installed, but not in use.  Either because is is not enabled by the user or the global setting "Activate enabled Patches when booting" is disabled (or both).<br />
 Note that Patchmanager before v3.2.1 used the problematic term "~~unapplied~~" for this.
 
 #### install
-(a Patch)<br />
+[a Patch]<br />
 Addresses the process of downloading and installing a Patch, after which it is locally deployed on the device but disabled and hence inactive.
 
 
@@ -94,7 +94,7 @@ This is the correct spelling of the community platform for hosting package repos
 Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings: May address a Patch, the [`patch` command](#patch-1) or a [patch file](#patch-file), depending on the context.
 
 #### `patch`
-(command) [with `patch` in monospaced font]<br />
+[command] (with `patch` in monospaced font)<br />
 Denotes the `patch` command (UNIX utility).
 
 #### patch file
@@ -102,7 +102,7 @@ A file in "unified diff format", which can be applied by the [`patch` command](#
 Usually created by the [`diff` command](#diff-1) using the option switch `-u`.  Basically synonym to "[diff file](#diff-file)".
 
 #### Patch
-[spelled with a capital "P"]<br />
+(spelled with a capital "P")<br />
 A patch bundle for Patchmanager, either from the Web Catalog or as an RPM.<br />
 It is *always* spelled with a capital "P", because it is a name, specifically conforming to this definition.<br />
 It always contains a single [patch file](#patch-file) and might contain additional files (metadata, icon etc.).
@@ -120,7 +120,7 @@ Patchmanager's non-interactive background process.<br />
 It is spelled with a capital "**D**", because it is a name.
 
 #### *Punctuation marks* 
-[their usage and meaning in the UI (user interface)]:
+(their usage and meaning in the UI (user interface)):
   * Full sentences which include a verb shall end with a full stop ("**.**"), except for pulley menu entries.<br />It must be omitted for phrases which are not real sentences, e.g. lacking a verb or object.
   * The exclamation mark ("**!**") shall solely be used to conclude full sentences, which indicate that something went wrong (denoting failures, errors etc.).<br />Do not use it for simply emphasising a statement.
   * The ellipsis character ("**…**") denotes that a new window, page or view will be opened.<br />Do not use it or its improper substitution by three full stop characters ("**. . .**") for indicating "continuing" or "wait a while".
@@ -130,11 +130,11 @@ It is spelled with a capital "**D**", because it is a name.
 ## R
 
 #### remove
-(a Patch)<br />
+[a Patch]<br />
 Deleting a Patch (i.e. all its locally deployed components) from a device. 
 
 #### `rpm`
-[in monospaced font]<br />
+(in monospaced font)<br />
 Usually addresses the `rpm` command, but is sometimes ambiguously used to address the whole RPM utility.
 
 #### RPM
@@ -183,11 +183,11 @@ A web page, which lists all available releases of SailfishOS at [coderus.openrep
 ## U
 
 #### ~~unapply~~
-(a Patch)<br />
+[a Patch]<br />
 Superseded by "deactivate", because "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic in a couple of other languages.  Furthermore it was overloaded by meaning (in Patchmanager's UI) both, "disable" and "deactivate"; respectively the state term "unapplied" addressed both, "disabled" and "inactive".
 
 #### ~~uninstall~~
-(a Patch)<br />
+[a Patch]<br />
 Awkward IT-term, the proper term is "remove", which is also the term which superseded "~~uninstall~~" for Patchmanager.
 
 
