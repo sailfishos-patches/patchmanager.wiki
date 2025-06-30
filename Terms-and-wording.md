@@ -49,7 +49,7 @@ Ambiguous term, to be avoided, because using it without explicitly specifying wh
 Usually it is to be interpreted as a colloquialism among UNIX geeks for the output of the `diff` command, either on the screen or in a "diff file", but may as well address the [`diff` command](#diff-1) or a [diff file](#diff-file) proper, depending on the context.
 
 #### `diff`
-[command] (with `diff` in monospaced font)<br />
+[command] (with `diff` in mono-spaced font)<br />
 Denotes the `diff` command (UNIX utility).
 
 #### diff file
@@ -94,7 +94,7 @@ This is the correct spelling of the community platform for hosting package repos
 Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings: May address a Patch, the [`patch` command](#patch-1) or a [patch file](#patch-file), depending on the context.
 
 #### `patch`
-[command] (with `patch` in monospaced font)<br />
+[command] (with `patch` in mono-spaced font)<br />
 Denotes the `patch` command (UNIX utility).
 
 #### patch file
@@ -104,7 +104,7 @@ Usually created by the [`diff` command](#diff-1) using the option switch `-u`.  
 #### Patch
 (spelled with a capital "P")<br />
 A patch bundle for Patchmanager, either from the Web Catalog or as an RPM.<br />
-It is *always* spelled with a capital "P", because it is a name, specifically conforming to this definition.<br />
+It is *always* spelled with a capital "**P**", because it is a name, specifically conforming to this definition.<br />
 It always contains a single [patch file](#patch-file) and might contain additional files (metadata, icon etc.).
 
 #### Patch RPM
@@ -134,7 +134,7 @@ It is spelled with a capital "**D**", because it is a name.
 Deleting a Patch (i.e. all its locally deployed components) from a device. 
 
 #### `rpm`
-(in monospaced font)<br />
+(in mono-spaced font)<br />
 Usually addresses the `rpm` command, but is sometimes ambiguously used to address the whole RPM utility.
 
 #### RPM
