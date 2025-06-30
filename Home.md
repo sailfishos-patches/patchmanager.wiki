@@ -9,7 +9,7 @@ Please utilise these Wiki pages as a style and formatting reference for new page
 
 ### Unfinished pages
 
-All other pages are merely a collection (by cut & paste) of content which has been dispersed over various web-pages.<br />
+All other pages are merely a collection (by copy & paste) of content which has been dispersed over various web-pages.<br />
 I.e., they might need to be overhauled in terms of formatting, wording and content.
 * [**Capturing logs**](https://github.com/sailfishos-patches/patchmanager/wiki/Capturing-logs)
 * [**Creating a Patch**](https://github.com/sailfishos-patches/patchmanager/wiki/Creating-a-Patch)
