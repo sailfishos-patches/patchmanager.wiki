@@ -28,7 +28,7 @@ Also note that this is completely unrelated to "install", but related to "enable
 #### ~~apply~~
 [a Patch]<br />
 Superseded by "activate", because its antonym ("counter-term") "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic in a couple of other languages.  Furthermore it was overloaded by meaning (in Patchmanager's UI) both, "enable" and "activate"; respectively the state term "applied" addressed both, "enabled" and "active".<br />
-<sub>Note that outside of the UI (user interface) the term "to apply a [patch file](#patch-file)" (but not a "Patch"!) is a common technical phrase, which might be used in technical documentation, comments in source code etc.</sub>
+<sub>Note that outside of Patchmanager's UI (user interface) the term "to apply a [patch file](#patch-file)" (but not a "Patch"!) is a common technical phrase, which might be used in technical documentation, comments in source code etc.</sub>
 
 
 ## D
