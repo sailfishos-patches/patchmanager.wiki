@@ -46,15 +46,15 @@ Also note that this is completely unrelated to "remove", but related to "disable
 
 #### ~~diff~~
 Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings.<br />
-Usually it is to be interpreted as a colloquialism among UNIX geeks for the output of the `diff` command, either on the screen or in a "diff file", but may as well address the [`diff`](#diff-1) command or a [diff file](#diff-file) proper, depending on the context.
+Usually it is to be interpreted as a colloquialism among UNIX geeks for the output of the `diff` command, either on the screen or in a "diff file", but may as well address the [`diff` command](#diff-1) or a [diff file](#diff-file) proper, depending on the context.
 
 #### `diff`
-[in monospaced font]<br />
+(command) [with `diff` in monospaced font]<br />
 Denotes the `diff` command (UNIX utility).
 
 #### diff file
-The output of the [`diff`](#diff-1) command redirected to a file.  Basically synonym to "[patch file]](#patch-file)", which is the more common term.<br />
-It can be utilised by the [`patch`](#patch-1) utility to alter one or multiple, arbitrary files.
+The output of the [`diff` command](#diff-1) redirected to a file.  Basically synonym to "[patch file]](#patch-file)", which is the more common term.<br />
+It can be utilised by the [`patch` command](#patch-1) to alter one or multiple, arbitrary files.
 
 #### disable
 (a Patch)<br />
@@ -91,15 +91,15 @@ This is the correct spelling of the community platform for hosting package repos
 ## P
 
 #### ~~patch~~
-Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings: May address a Patch, the [`patch`](#patch-1) command or a [patch file](#patch-file), depending on the context.
+Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings: May address a Patch, the [`patch` command](#patch-1) or a [patch file](#patch-file), depending on the context.
 
 #### `patch`
-[in monospaced font]<br />
+(command) [with `patch` in monospaced font]<br />
 Denotes the `patch` command (UNIX utility).
 
 #### patch file
-A file in "unified diff format", which can be applied by the [`patch`](#patch-1) command.<br />
-Usually created by the [`diff`](#diff-1) command using the option switch `-u`.  Basically synonym to "[diff file](#diff-file)".
+A file in "unified diff format", which can be applied by the [`patch` command](#patch-1).<br />
+Usually created by the [`diff` command](#diff-1) using the option switch `-u`.  Basically synonym to "[diff file](#diff-file)".
 
 #### Patch
 [spelled with a capital "P"]<br />
