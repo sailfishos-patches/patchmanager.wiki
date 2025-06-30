@@ -41,8 +41,8 @@ Mind that Patchmanager Daemon is written with a capital "**D**", because it is t
 [a Patch]<br />
 The technical process of putting a Patch out of active use.<br />
 Its state term is simply "**in**active", not "deactivated" (even though one can argue that these two terms have a slightly different meaning).<br />
-Note that Patchmanager before v3.2.1 used the problematic term "~~unapply~~" and its state term "~~unapplied~~" for this, but also for "disable" / "disabled".<br />
-Also note that this is completely unrelated to "remove", but related to "disable", which denotes the user interaction of marking a Patch as disabled in order to tell Patchmanager not to activate it.
+Note that Patchmanager before v3.2.1 used the problematic term "~~unapply~~" and its state term "~~unapplied~~" for this, but also for "[disable](disable)" / "[disabled](disabled)".<br />
+Also note that this is completely unrelated to "remove", but related to "[disable](disable)", which denotes the user interaction of marking a Patch as [disabled](disabled) in order to tell Patchmanager not to activate it.
 
 #### ~~diff~~
 Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings.<br />
@@ -53,13 +53,18 @@ Usually it is to be interpreted as a colloquialism among UNIX geeks for the outp
 Denotes the `diff` command (UNIX utility).
 
 #### diff file
-The output of the [`diff` command](#diff-1) redirected to a file.  Basically synonym to "[patch file]](#patch-file)", which is the more common term.<br />
+The output of the [`diff` command](#diff-1) redirected to a file.  Basically synonym to "[patch file](#patch-file)", which is the more common term.<br />
 It can be utilised by the [`patch` command](#patch-1) to alter one or multiple, arbitrary files.
 
 #### disable
 [a Patch]<br />
 Marking a [Patch](#patch-2) to be inactive.<br />
-See also "[deactivate](deactivate)", which denotes the technical process of putting a Patch out of use, while "[disable](disable)" denotes the user interaction of marking a Patch to be inactive.
+See also "[deactivate](deactivate)", which denotes the technical process of putting a Patch out of use, while "disable" denotes the user interaction of marking a Patch as "[disabled](disabled)" to be(come) inactive.
+
+#### disabled
+[Patch]<br />
+State term for a [Patch](#patch-2) marked to be(come) inactive.<br />
+See also "[disable](disable)" for the user interaction of marking a Patch to be(come) inactive.
 
 
 ## E
@@ -79,7 +84,7 @@ Note that Patchmanager before v3.2.1 used the problematic term "~~unapplied~~" f
 
 #### install
 [a Patch]<br />
-Addresses the process of downloading and installing a Patch, after which it is locally deployed on the device but disabled and hence inactive.
+Addresses the process of downloading and installing a Patch, after which it is locally deployed on the device but [disabled](disabled) and hence inactive.
 
 
 ## O
@@ -184,7 +189,7 @@ A web page, which lists all available releases of SailfishOS at [coderus.openrep
 
 #### ~~unapply~~
 [a Patch]<br />
-Superseded by "deactivate", because "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic in a couple of other languages.  Furthermore it was overloaded by meaning (in Patchmanager's UI) both, "disable" and "deactivate"; respectively the state term "unapplied" addressed both, "disabled" and "inactive".
+Superseded by "deactivate", because "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic in a couple of other languages.  Furthermore it was overloaded by meaning (in Patchmanager's UI) both, "[disable](disable)" and "deactivate"; respectively the state term "unapplied" addressed both, "[disable](disable)" and "inactive".
 
 #### ~~uninstall~~
 [a Patch]<br />
