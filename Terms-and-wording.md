@@ -5,14 +5,14 @@ Please use the discussion thread ["Problematic source strings for translations"]
 ## 0 - 9
 
 #### 32-bit
-[CPU architecture or software binary, i.e. executable]<br />
+[CPU architecture] or [software binary] (i.e. executable file) etc.<br />
 Not spelled "32bit" or "32 bit".  This distinguishes it clearly from e.g. "32 bits" (i.e. 4 bytes).
 
 #### 32- / 64-bit
 Not spelled "32/64bit" or "32 / 64 bit", but may alternatively be spelled "32-/64-bit".
 
 #### 64-bit
-[CPU architecture or software binary, i.e. executable]<br />
+[CPU architecture] or [software binary] (i.e. executable file) etc.<br />
 Not spelled "64bit" or "64 bit".  This distinguishes it clearly from e.g. "64 bits" (i.e. 8 bytes).
 
 
