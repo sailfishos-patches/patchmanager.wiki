@@ -28,7 +28,7 @@ Also note that this is completely unrelated to "install", but related to "enable
 #### ~~apply~~
 (a Patch)<br />
 Superseded by "activate", because its antonym ("counter-term") "~~unapply~~" and its state term "~~unapplied~~" are awkward and slightly problematic in English and seriously problematic in a couple of other languages.  Furthermore it was overloaded by meaning (in Patchmanager's UI) both, "enable" and "activate"; respectively the state term "applied" addressed both, "enabled" and "active".<br />
-<sub>Note that outside of the UI (user interface) the term "to apply a patch file" (but not a "Patch"!) is a common technical phrase, which might be used in technical documentation, comments in source code etc.</sub>
+<sub>Note that outside of the UI (user interface) the term "to apply a [patch file](#patch-file)" (but not a "Patch"!) is a common technical phrase, which might be used in technical documentation, comments in source code etc.</sub>
 
 
 ## D
@@ -46,35 +46,35 @@ Also note that this is completely unrelated to "remove", but related to "disable
 
 #### ~~diff~~
 Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings.<br />
-Usually it is to be interpreted as a colloquialism among UNIX geeks for the output of the `diff` command, either on the screen or in a "diff file", but may as well address the `diff` command or a diff file proper, depending on the context.
+Usually it is to be interpreted as a colloquialism among UNIX geeks for the output of the `diff` command, either on the screen or in a "diff file", but may as well address the [`diff`](#diff-1) command or a [diff file](#diff-file) proper, depending on the context.
 
 #### `diff`
 [in monospaced font]<br />
 Denotes the `diff` command (UNIX utility).
 
 #### diff file
-The output of the `diff` command redirected to a file.  Basically synonym to "patch file", which is the more common term.<br />
-It can be utilised by the `patch` utility to alter one or multiple, arbitrary files.
+The output of the [`diff`](#diff-1) command redirected to a file.  Basically synonym to "[patch file]](#patch-file)", which is the more common term.<br />
+It can be utilised by the [`patch`](#patch-1) utility to alter one or multiple, arbitrary files.
 
 #### disable
 (a Patch)<br />
-Marking a Patch to be inactive.<br />
-See also "deactivate", which denotes the technical process of putting a Patch out of use, while "disable" denotes the user interaction of marking a Patch to be inactive.
+Marking a [Patch](#patch-2) to be inactive.<br />
+See also "[deactivate](deactivate)", which denotes the technical process of putting a Patch out of use, while "[disable](disable)" denotes the user interaction of marking a Patch to be inactive.
 
 
 ## E
 
 #### enable
 (a Patch)<br />
-Marking a Patch to be activated.<br />
-See also "activate", which denotes the technical process of putting a Patch into use, while "enable" denotes the user interaction of marking a Patch to be activated.
+Marking a [Patch](#patch-2) to be activated.<br />
+See also "[activate](activate)", which denotes the technical process of putting a Patch into use, while "[enable](enable)" denotes the user interaction of marking a Patch to be activated.
 
 
 ## I
 
 #### inactive
 (Patch)<br />
-A Patch, which is installed, but not in use.  Either because is is not enabled by the user or the global setting "Activate enabled Patches when booting" is disabled (or both).<br />
+A [Patch](#patch-2), which is installed, but not in use.  Either because is is not enabled by the user or the global setting "Activate enabled Patches when booting" is disabled (or both).<br />
 Note that Patchmanager before v3.2.1 used the problematic term "~~unapplied~~" for this.
 
 #### install
@@ -91,21 +91,21 @@ This is the correct spelling of the community platform for hosting package repos
 ## P
 
 #### ~~patch~~
-Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings: May address a Patch, the `patch` command or a patch file, depending on the context.
+Ambiguous term, to be avoided, because using it without explicitly specifying what is meant regularly results in misunderstandings: May address a Patch, the [`patch`](#patch-1) command or a [patch file](#patch-file), depending on the context.
 
 #### `patch`
 [in monospaced font]<br />
 Denotes the `patch` command (UNIX utility).
 
 #### patch file
-A file in "unified diff format", which can be applied per the `patch` command.<br />
-Usually created by the `diff` command using the option switch `-u`.  Basically synonym to "diff file".
+A file in "unified diff format", which can be applied by the [`patch`](#patch-1) command.<br />
+Usually created by the [`diff`](#diff-1) command using the option switch `-u`.  Basically synonym to "[diff file](#diff-file)".
 
 #### Patch
 [spelled with a capital "P"]<br />
 A patch bundle for Patchmanager, either from the Web Catalog or as an RPM.<br />
 It is *always* spelled with a capital "P", because it is a name, specifically conforming to this definition.<br />
-It always contains a single patch file and might contain additional files (metadata, icon etc.).
+It always contains a single [patch file](#patch-file) and might contain additional files (metadata, icon etc.).
 
 #### Patch RPM
 Explicitly denotes a Patch packaged as an RPM file in contrast to a Patch from the Web Catalog.<br />
@@ -144,7 +144,7 @@ But in practice "RPM" is very often used to denote an RPM file, aka RPM package.
 #### RPM file
 An installable file bundle for the RPM (RedHat Package Manager) utility.<br />
 Usually used for distributing executable files, but may bundle any kind of files.<br />
-In the context of Patchmanager mostly used as a way to bundle a patch file with its associated files and to distribute the resulting "RPM Patch", as an alternative to the distribution via the Web Catalog.
+In the context of Patchmanager mostly used as a way to bundle a [patch file](#patch-file) with its associated files and to distribute the resulting "RPM Patch", as an alternative to the distribution via the Web Catalog.
 
 #### RPM package
 Synonym for "RPM file".
@@ -194,7 +194,7 @@ Awkward IT-term, the proper term is "remove", which is also the term which super
 ## W
 
 #### Web Catalog
-A web service, which hosts Patches and manages the upload of their contents (a patch file and associated data).<br />
+A web service, which hosts Patches and manages the upload of their contents (a [patch file](#patch-file) and associated data).<br />
 Runs at OpenRepos and is maintained by Coderus at https://coderus.openrepos.net/pm2/
 
 #### Web Catalog Patch
