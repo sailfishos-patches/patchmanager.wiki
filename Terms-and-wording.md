@@ -35,7 +35,7 @@ Superseded by "activate", because its antonym ("counter-term") "~~unapply~~" and
 
 #### daemon
 A non-interactive background process on a UNIX machine.<br />
-Mind that Patchmanager Daemon is written with a capital "**D**", because it is the name of this software, not just simply Patchmanager's daemon.
+Mind that Patchmanager Daemon is written with a capital "**D**", because it is the name of this software component, not just simply Patchmanager's daemon.
 
 #### deactivate
 [a Patch]<br />
